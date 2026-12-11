@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet">
+  <Worksheet Name="Comparison">
+    <Table>
+      <Row>
+        <Cell>
+          <Data Type="String">Capability</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Ai Swami</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Perplexity</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">SearchGPT</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Truth-anchored synthesis</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes — Contradiction Matrix + Trust &amp; Epistemic Integrity</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Partial — citations only</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Partial — citations only</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">L1–L5 response shaping</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes — reading-level + structure gated</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Grounded multi-source consensus</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes — 3-tier grounding + .gov/.edu overrides</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Anti-sycophancy guard (NRL-C7..C12)</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">PSGWSP / GIGO heuristics (NRL-C13..C16)</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Democratization overlay (NRL-C17..C21)</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes — equitable framing</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Neutral</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Neutral</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">PPARR Security Bubble (0717)</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes — sticky quarantine + CV gate</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No public equivalent</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No public equivalent</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Protection Doctrine (0521-016)</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes — humans-first, non-retaliatory</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">N/A</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">N/A</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Offline fallback + LKGS rollback</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Cognitive Genesis synapse linking</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes — glyph-encoded IL</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Deep ML training breadcrumbs</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes — every response</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Master Admin doctrine binding</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">No</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Voice + CV + audio ambient loop</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Yes</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Voice only</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Voice only</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Cost to end user</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Free tier + Subscriber tier</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Free + Pro</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Bundled with ChatGPT Plus</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data Type="String">Primary differentiator</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Truth anchoring + explicit doctrine stack</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">Answer engine with citations</Data>
+        </Cell>
+        <Cell>
+          <Data Type="String">GPT search with citations</Data>
+        </Cell>
+      </Row>
+    </Table>
+    <Meta>
+      <nrl>NRL-2026-0717-SEARCH-ENGINE-COMPARISON</nrl>
+      <generated_at>2026-07-17T20:17:20.896164Z</generated_at>
+      <rows>16</rows>
+    </Meta>
+  </Worksheet>
+</Workbook>

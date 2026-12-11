@@ -1,0 +1,2517 @@
+{
+  "runs": [
+    {
+      "ts": "2026-05-15T21:11:38.350Z",
+      "passed": 19,
+      "failed": 0,
+      "total": 19,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-18T21:55:17.582Z",
+      "passed": 18,
+      "failed": 0,
+      "total": 18,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-18T21:55:41.424Z",
+      "passed": 18,
+      "failed": 0,
+      "total": 18,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-18T21:56:03.991Z",
+      "passed": 18,
+      "failed": 0,
+      "total": 18,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-18T21:56:21.450Z",
+      "passed": 19,
+      "failed": 0,
+      "total": 19,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-18T21:56:34.089Z",
+      "passed": 19,
+      "failed": 0,
+      "total": 19,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-18T21:56:49.001Z",
+      "passed": 19,
+      "failed": 0,
+      "total": 19,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-19T14:02:06.853Z",
+      "passed": 19,
+      "failed": 0,
+      "total": 19,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-21T17:24:19.688Z",
+      "passed": 19,
+      "failed": 0,
+      "total": 19,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-28T23:38:34.562Z",
+      "passed": 19,
+      "failed": 0,
+      "total": 19,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-30T01:00:08.505Z",
+      "passed": 22,
+      "failed": 1,
+      "total": 23,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui[\\/]react-dom",
+          "status": "fail",
+          "detail": "AssertionError: expected '          if (/[\\\\/]node_modules[\\\\/]…' to contain '@floating-ui[\\/]react-dom'"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-05-30T01:00:41.471Z",
+      "passed": 23,
+      "failed": 0,
+      "total": 23,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-06-03T19:44:32.701Z",
+      "passed": 23,
+      "failed": 0,
+      "total": 23,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-06-23T15:59:20.158Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-06-23T16:00:04.965Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-06-23T16:00:38.377Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-06-23T18:27:07.511Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-01T01:11:38.166Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-03T22:53:49.950Z",
+      "passed": 25,
+      "failed": 0,
+      "total": 25,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-05T22:25:20.219Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-15T20:25:48.839Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-09-30T23:58:50.268Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07T22:30:23.017Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07T22:32:43.555Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07T22:41:51.430Z",
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "results": [
+        {
+          "name": "vite.react-chunk-regex-present",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-helmet-async",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@tanstack[\\\\/]react-query",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sync-external-store",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-router-dom",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.scheduler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.lucide-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@radix-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@react-three",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-reconciler",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-use-measure",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.its-fine",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.suspend-react",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.@floating-ui",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-remove-scroll",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.use-sidecar",
+          "status": "pass"
+        },
+        {
+          "name": "vite.react-chunk.react-transition-group",
+          "status": "pass"
+        },
+        {
+          "name": "import.App",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Index",
+          "status": "pass"
+        },
+        {
+          "name": "import.pages/Downloads",
+          "status": "pass"
+        },
+        {
+          "name": "import.MasterAdminSuiteConsole",
+          "status": "pass"
+        },
+        {
+          "name": "import.ExternalCommerceSnapshotPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.FailedWebhookDrilldownPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorActivityAuditPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.MonitorDesigneeManagerPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.BuildDiagnosticsPanel",
+          "status": "pass"
+        },
+        {
+          "name": "import.AppErrorBoundary",
+          "status": "pass"
+        }
+      ]
+    }
+  ]
+}

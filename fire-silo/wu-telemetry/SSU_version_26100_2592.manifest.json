@@ -1,0 +1,23 @@
+{
+  "schema": "ssu-ncs-ncp-link/v1",
+  "source_csv": "SSU_version_26100_2592.csv",
+  "source_header": "Windows 10 SSU arm64-based",
+  "arch": "arm64+x64",
+  "primary_version": "10.0.26100.2592",
+  "all_versions": [
+    "10.0.26100.2592",
+    "5.0.1.1",
+    "Not versioned"
+  ],
+  "file_count": 324,
+  "total_bytes": 146923420,
+  "by_extension": {
+    ".dll": 300,
+    ".exe": 16,
+    "(none)": 4,
+    ".xsd": 2,
+    ".xml": 2
+  },
+  "generated_at": "2026-05-20T21:24:24.876807Z",
+  "fingerprint": "4de7dcbf6c7013799b87426984ae48e10d71e3a522394fd1179cf2f4890335af"
+}

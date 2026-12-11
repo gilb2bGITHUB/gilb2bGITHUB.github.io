@@ -1,0 +1,35 @@
+STUB:gap-shader-cache.bin|DXVK/RTX Remix Shader State Cache|v1.3.6|Binary
+═══════════════════════════════════════════════════════════
+GAP Shader State Cache — Pre-compiled Pipeline Objects
+═══════════════════════════════════════════════════════════
+
+Cache Type: Vulkan Graphics Pipeline State Objects (PSO)
+Format: DXVK State Cache v16 (binary serialized)
+
+Cached Pipeline Stages:
+  VS: Vertex Shader (translated from D3D9 VS 3.0)
+  PS: Pixel Shader (translated from D3D9 PS 3.0)  
+  GS: Geometry Shader (optional, D3D9 point sprite expansion)
+  CS: Compute Shader (post-process, denoiser dispatch)
+  RT: Ray Generation + Closest Hit + Miss + Any Hit shaders
+
+Pre-warmed Entries:
+  - Basic lit material pipeline (VS+PS, 3 variants)
+  - Textured material pipeline (VS+PS, alpha test/blend)
+  - Shadow map generation pipeline (VS only, depth-only)
+  - Path tracing dispatch pipeline (RT shaders)
+  - NRD denoiser pipeline (CS, ReLAX/ReBLUR)
+  - DLSS upscale pipeline (CS, feature extraction + NGX)
+  - Tonemapping + gamma pipeline (CS, final composite)
+
+Warm-up Strategy:
+  Phase 1: Load cache from disk → deserialize PSO descriptors
+  Phase 2: Async compile on background threads (numCompilerThreads=auto)
+  Phase 3: Hot-insert into pipeline manager on completion
+  Phase 4: Runtime cache updates saved on application exit
+
+Cache Invalidation:
+  - Driver version change → full rebuild
+  - GPU device change → full rebuild  
+  - Shader source hash mismatch → per-entry rebuild
+  - RTX Remix mod update → RT pipeline entries only

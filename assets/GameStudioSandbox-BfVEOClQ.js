@@ -1,0 +1,2 @@
+import{j as t}from"./react-Cke64NHh.js";import{av as m}from"./index-VpvSlfoE.js";import"./vendor-DB2QiPpe.js";import"./three-D06pLd47.js";import"./runtime-helpers-CmEaCU22.js";import"./ui-utils-C1kxpEqO.js";import"./supabase-BTPnesT0.js";import"./motion-CJKNbiKl.js";import"./charts-BTziRqAp.js";function n(){return t.jsxs("main",{className:"mx-auto max-w-3xl p-4",children:[t.jsx("h1",{className:"mb-2 text-lg font-semibold",children:"DIY 3D Game Studio"}),t.jsx(m,{})]})}export{n as default};
+//# sourceMappingURL=GameStudioSandbox-BfVEOClQ.js.map

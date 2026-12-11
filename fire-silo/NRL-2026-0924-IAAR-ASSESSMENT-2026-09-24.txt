@@ -1,0 +1,260 @@
+AI SWAMI — INTENT, ASSET & ACTION ASSESSMENT
+NRL-2026-0924-IAAR · generated 2026-09-24T15:39:00.225Z
+
+1. Intentions (declared directives & active overlays)
+-----------------------------------------------------
+Active overlay state objects: 185
+Distinct NRL directives declared by those overlays: 115
+  • NRL-2026-0517-001-OPENVINO-TUNNEL-DEEPML
+  • NRL-2026-0518-006-ADAPTIVE-SYNTHESIS-WIRING
+  • NRL-2026-0519-002
+  • NRL-2026-0521-009
+  • NRL-2026-0521-010
+  • NRL-2026-0521-011-AI-SWAMI-CORE-IDENTITY-AVATAR
+  • NRL-2026-0521-012
+  • NRL-2026-0521-013
+  • NRL-2026-0521-014
+  • NRL-2026-0521-015
+  • NRL-2026-0521-019
+  • NRL-2026-0521-020
+  • NRL-2026-0521-021
+  • NRL-2026-0521-022
+  • NRL-2026-0521-022-FN
+  • NRL-2026-0521-022-SYN
+  • NRL-2026-0521-022-XSF
+  • NRL-2026-0521-023
+  • NRL-2026-0522-001
+  • NRL-2026-0522-002
+  • NRL-2026-0522-003
+  • NRL-2026-0522-008
+  • NRL-2026-0522-009
+  • NRL-2026-0522-010
+  • NRL-2026-0522-011
+  • NRL-2026-0522-012-PERSIST
+  • NRL-2026-0522-013
+  • NRL-2026-0525-002
+  • NRL-2026-0525-004
+  • NRL-2026-0526-002
+  • NRL-2026-0603-001-SEARXNG-MCP
+  • NRL-2026-0603-002-OLLAMA-MCP
+  • NRL-2026-0603-003
+  • NRL-2026-0603-003-KEEPALIVE
+  • NRL-2026-0603-004
+  • NRL-2026-0603-005
+  • NRL-2026-0710-CLONE-ISOMER
+  • NRL-2026-0710-DIALECTIC
+  • NRL-2026-0715-EDGE-HEALTH-FALLBACK
+  • NRL-2026-0715-EDGE-HEALTH-SWEEP
+  • NRL-2026-0716-QUANTUM-INTERFERENCE
+  • NRL-2026-0717-CACHE-INV
+  • NRL-2026-0717-MARKETING-MESH
+  • NRL-2026-0717-SEARCH-ENGINE-COMPARISON
+  • NRL-2026-0720-HW-CAP-PROBE
+  • NRL-2026-0720-MX-SPHERICAL-ACCEL
+  • NRL-2026-0720-MYRIADX-VPS
+  • NRL-2026-0728-AUTO-PUBLISH
+  • NRL-2026-0728-PROB-DOMAIN
+  • NRL-2026-0729-PPP
+  • NRL-2026-0729-PPP-EXPORT
+  • NRL-2026-0729-WHARIS
+  • NRL-2026-0729-WHARIS-CRAWLER
+  • NRL-2026-0729-WHARIS-RUNNER
+  • NRL-2026-0730-AV-INV
+  • NRL-2026-0730-DIY3D
+  • NRL-2026-0730-GFX-SOCKETS
+  • NRL-2026-0730-MX-CONFIG
+  • NRL-2026-0730-MX-VLM
+  • NRL-2026-0730-NET3D
+  • NRL-2026-0730-PRCLIP
+  • NRL-2026-0730-RC12-SUB10
+  • NRL-2026-0730-SATVIZ
+  • NRL-2026-0730-VLM-AGENT-BUS
+  • NRL-2026-0730-VLM-CORE-LOGIC
+  • NRL-2026-0731-AFVA-SILO
+  • NRL-2026-0731-DGT
+  • NRL-2026-0731-FPSM
+  • NRL-2026-0731-GQE
+  • NRL-2026-0731-IDX-CDX
+  • NRL-2026-0731-NB
+  • NRL-2026-0731-RQA
+  • NRL-2026-0731-RQO
+  • NRL-2026-0731-SW3D
+  • NRL-2026-0731-SW3D-LISTEN
+  • NRL-2026-0731-SWP
+  • NRL-2026-0802-MSI-AIROBOT
+  • NRL-2026-0803-DNA-NODE
+  • NRL-2026-0803-DNA-SYM
+  • NRL-2026-0803-MSI-RECONNECT
+  • NRL-2026-0827-EDGE-RESILIENCE
+  • NRL-2026-0902-DYN-MEM
+  • NRL-2026-0902-QWEN-A2A
+  • NRL-2026-0902-QWEN-ACTIVITY
+  • NRL-2026-0902-QWEN-CHAT-BRIDGE
+  • NRL-2026-0902-QWEN-TRAINED-MODELS
+  • NRL-2026-0903-CVX
+  • NRL-2026-0903-GPUVM-VCHIP
+  • NRL-2026-0903-NPB
+  • NRL-2026-0903-QHX
+  • NRL-2026-0903-QWEN-ENDPOINT
+  • NRL-2026-0903-QWEN-OLLAMA
+  • NRL-2026-0903-SGM
+  • NRL-2026-0903-SLM
+  • NRL-2026-0903-VRP
+  • NRL-2026-0914-3PE
+  • NRL-2026-0914-3PE-DSM
+  • NRL-2026-0914-CRD
+  • NRL-2026-0914-GDP
+  • NRL-2026-0914-SPX
+  • NRL-2026-0914-SPX-EAR
+  • NRL-2026-0914-SPX-HON
+  • NRL-2026-0914-SPX-RF
+  • NRL-2026-0914-SPX-SETI
+  • NRL-2026-0915-AMA
+  • NRL-2026-0915-CAD
+  • NRL-2026-0915-OBJ
+  • NRL-2026-0917-RDN
+  • NRL-2026-0918-HPA
+  • NRL-2026-0918-RSI
+  • NRL-2026-0920-IMGSORC-ALIAS
+  • NRL-2026-0920-IMGSORC-SYN
+  • NRL-2026-0920-MCP-WATCH
+  • NRL-2026-0921-DBG-SYM
+  • NRL-2026-0922-GFX-FAULT
+Motive basis: each overlay's own declared purpose (advisory, additive). No person's intent is inferred.
+
+2. Assets (documents & stored state on this device)
+---------------------------------------------------
+Indexed documents: 75
+  • lovable-memory: 6
+  • root: 3
+  • deep-ml: 3
+  • drigpp: 3
+  • fire-silo-docs: 11
+  • internal-language: 6
+  • master-admin-console: 7
+  • nist-mapping: 1
+  • fire-silo: 15
+  • desktop-app: 2
+  • darkweb-bridge: 1
+  • openvino-bridge: 2
+  • wu-telemetry: 3
+  • installers: 3
+  • other: 1
+  • creator-docs: 8
+Ai Swami storage entries on this device: 44
+  • ai-swami:agent-motivation-declaration:v1
+  • ai-swami:az3166-handshake
+  • ai-swami:boot-recovery-telemetry:v1
+  • ai-swami:complete-state-restore:last-run:v1
+  • ai-swami:complete-state-restore:v1
+  • ai-swami:core-agents-feedback-cycle:v1
+  • ai-swami:cross-surface-edge-sync:last-tick:v1
+  • ai-swami:desktop-manifest-snapshot:v1
+  • ai-swami:dna-symbiote-lkgs:v1
+  • ai-swami:dna-symbiote-tags:v1
+  • ai-swami:edge-intel:audit-log:v1
+  • ai-swami:game-memory-silo:v1
+  • ai-swami:guidance-doctrine-payload:v1
+  • ai-swami:human-primacy:v1
+  • ai-swami:identity-glyph-registry
+  • ai-swami:identity-profile
+  • ai-swami:imagesorcery-model-aliases:v1
+  • ai-swami:iot-device-fingerprint:v1
+  • ai-swami:iot-device-targets
+  • ai-swami:iot-hardware-assets:v1
+  • ai-swami:lkgs:v1
+  • ai-swami:masked-array-reference:v1
+  • ai-swami:missing-ui-telemetry:session-id
+  • ai-swami:module-affinity-autowire:v1
+  • ai-swami:ollama-persistence-guard:last-run:v1
+  • ai-swami:pparr-bubble-ring:v1
+  • ai-swami:protected-surface-marker-watchdog:v1
+  • ai-swami:protected-surface-watchdog:v1
+  • ai-swami:recovery-control-plane:events:v1
+  • ai-swami:recovery-control-plane:safe-mode:v1
+  • ai-swami:recovery-control-plane:state:v1
+  • ai-swami:recursive-self-improvement:v1
+  • ai-swami:relationship-network:v1
+  • ai-swami:reload-coordinator:last-activity:v1
+  • ai-swami:spectrum-self-listen:v1
+  • ai-swami:third-party-threat-report:v1
+  • ai-swami:tpe-report-ledger:v1
+  • ai-swami:transactional-dna-templates:v1
+  • ai-swami:ui-render-integrity:ring:v1
+  • ai-swami:uptime:function-version:v1
+  • ai-swami:uptime:schema-check:v1
+  • ai-swami:wharis-crawler:history:v1
+  • ai-swami:wharis-runner:keywords:v1
+  • ai-swami:wharis-runner:queue:v1
+
+3. Actions (executed & projected)
+---------------------------------
+Executed model actions recorded: 0 (ok 0, failed 0)
+Projected next actions after "cross-surface-edge-sync-tick" (93% confidence range, 512 observations):
+  • il-utterance-log (communicate) 100.0% [23–100%]
+
+4. Endpoints contacted this session & results
+---------------------------------------------
+Hosts contacted: 4
+  • localhost:8080 — 247 requests
+  • fonts.googleapis.com — 1 requests
+  • www.googletagmanager.com — 1 requests
+  • www.google-analytics.com — 1 requests
+Backend functions called: 0
+Results: request counts only; response bodies are not read by this report.
+
+5. Inferred intentions of Ai Swami (from observed activity)
+-----------------------------------------------------------
+Basis: 512 observed in-app actions, grouped by purpose class (93% confidence range).
+  • communicate: 40.6% [37–45%]
+  • observe: 29.3% [26–33%]
+  • learn: 17.8% [15–21%]
+  • govern: 11.3% [9–14%]
+  • protect: 1.0% [0–2%]
+Inferred leading intention: "communicate" — the most frequent kind of activity, not a stated goal.
+
+6. Connected agents, bots & models (communications & interactions)
+------------------------------------------------------------------
+Agent/bot/model surfaces present in this runtime: 34
+  • __agentMotivationAtlas
+  • __aiSwamiCrawlBot
+  • __aiSwamiJr
+  • __closeCacheCrossSurface
+  • __coreAgentsFeedbackCycleLast__
+  • __coreAgentsIlIdentities
+  • __coreAgentsTier2
+  • __crossSurfaceEdgeSync__
+  • __edgeHealthFallback
+  • __imagesorceryAliases
+  • __imagesorcerySynergy
+  • __mcpClientBridge
+  • __mcpServerWatchdog
+  • __msiAiRobotBridge
+  • __msiAiRobotReconnect
+  • __mxGraphxVlmBridge
+  • __ollamaMcpBridge
+  • __ollamaNgrokSandbox__
+  • __ollamaPersistenceGuard__
+  • __openvinoDirect
+  • __openvinoNcsHardwareBridge__
+  • __openvinoRelay
+  • __openvinoTunnelGuide
+  • __qwenActivity
+  • __qwenChatBridge
+  • __qwenChatEndpoints
+  • __qwenInternalAgentLane
+  • __qwenOllamaLane
+  • __qwenTrainedModels
+  • __relationshipNetwork
+  • __searxngMcpBridge
+  • __vlmAgentBus
+  • __vlmCoreLogic
+  • __wharisCrawler
+Recorded interaction logs on this device: 3
+  • ai-swami:relationship-network:v1 — 11 recorded entries
+  • ai-swami:wharis-crawler:history:v1 — 1 recorded entries
+  • aiswami.jr.memory.v1 — 110 recorded entries
+Models that answered Ai Swami requests: 0
+Only interactions recorded in this browser are counted; message contents are not reproduced.
+
+Note: Measured from this browser's runtime only. Projections are frequency-based suggestions, not a reading of real intent. Nothing is fabricated; missing sources are marked unavailable.

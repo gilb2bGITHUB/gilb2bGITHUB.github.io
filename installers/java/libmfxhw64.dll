@@ -1,0 +1,10 @@
+STUB:libmfxhw64.dll|Intel Media SDK Hardware Runtime|MFX API 1.35|x64
+MFX_INIT → Hardware Session → GPU Encode/Decode/VPP Pipeline
+Exports: MFXInit, MFXClose, MFXVideoDECODE_Init, MFXVideoENCODE_Init, MFXVideoVPP_Init
+GPU Acceleration: Intel Quick Sync Video (QSV) — Gen9+ iGPU
+Codec Support: H.264/AVC, H.265/HEVC, MPEG-2, VP9, AV1
+Surface Types: NV12, P010, RGB4, YUY2 (D3D9/D3D11/VAAPI shared)
+Plugin Loading: mfxplugin64_hw.dll (rotate, HEVC encode/decode)
+Thread Model: Async pipeline with internal task scheduler
+Memory: System memory + GPU video memory (shared surfaces)
+Integration: OpenCL interop via cl_intel_d3d11_nv12_media_sharing

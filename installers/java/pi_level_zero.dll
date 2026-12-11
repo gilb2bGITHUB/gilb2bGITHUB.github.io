@@ -1,0 +1,53 @@
+; Intel oneAPI Plugin Interface — Level Zero Backend
+; Module: pi_level_zero.dll
+; Platform: Windows x64
+; Classification: GOLD_STANDARD_REFERENCE | Graphics Assist Pipeline (GAP)
+;
+; PURPOSE:
+; SYCL Plugin Interface (PI) adapter for the Intel oneAPI Level Zero backend.
+; Translates SYCL PI calls into Level Zero API calls, providing direct
+; low-overhead access to Intel GPUs and NPUs without OpenCL overhead.
+;
+; PLUGIN INTERFACE (PI) → LEVEL ZERO MAPPING:
+; - piPlatformsGet() → zeDriverGet()
+; - piDevicesGet() → zeDeviceGet()
+; - piContextCreate() → zeContextCreate()
+; - piQueueCreate() → zeCommandQueueCreate() + zeCommandListCreate()
+; - piProgramBuild() → zeModuleCreate() (SPIR-V → native ISA)
+; - piKernelCreate() → zeKernelCreate()
+; - piEnqueueKernelLaunch() → zeCommandListAppendLaunchKernel()
+; - piextUSMDeviceAlloc() → zeMemAllocDevice()
+; - piextUSMSharedAlloc() → zeMemAllocShared()
+; - piEventCreate() → zeEventCreate()
+;
+; LEVEL ZERO FEATURES:
+; - Immediate command lists (ultra-low latency dispatch)
+; - Multiple command queues per device
+; - Fine-grained residency control
+; - Peer-to-peer memory access (multi-GPU)
+; - Kernel timestamp queries (GPU profiling)
+; - Module native binary caching (AOT compilation)
+;
+; DEVICE TARGETS:
+; - Intel Arc A-Series GPUs (Alchemist/Battlemage)
+; - Intel Xe-LPG integrated GPUs (Meteor Lake/Arrow Lake)
+; - Intel Data Center GPU Max/Flex Series
+; - Intel NPU via npu_level_zero_umd.dll
+;
+; INTEGRATION CHAIN:
+; sycl6.dll → pi_level_zero.dll → ze_loader.dll
+;                                → ze_tracing_layer.dll (debug)
+;                                → ze_validation_layer.dll (debug)
+;                                → Intel GPU UMD / npu_level_zero_umd.dll
+;
+; GAP RELEVANCE:
+; Primary backend for the Graphics Assist Pipeline on Intel hardware.
+; Provides lowest-latency GPU kernel dispatch for video processing
+; (MFX plugin suite) and compute workloads (OpenCL .cl kernels compiled
+; to SPIR-V). Enables direct GPU memory access to D3D11/D3D12 surfaces
+; via Level Zero interop, bypassing the OpenCL ICD loader overhead.
+;
+; VERSION: 6.0.0 (oneAPI 2025.1)
+; L0 API TARGET: Level Zero 1.9
+; DEPENDENCIES: ze_loader.dll, ze_tracing_layer.dll (optional), ze_validation_layer.dll (optional)
+; STATUS: PRODUCTION READY

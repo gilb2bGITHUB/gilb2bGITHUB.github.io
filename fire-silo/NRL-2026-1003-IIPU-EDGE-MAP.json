@@ -1,0 +1,978 @@
+{
+ "id": "NRL-2026-1003-IIPU-EDGE-MAP",
+ "generatedAt": "2026-10-03T21:32:47.271016Z",
+ "layers": {
+  "x": "surface (app, auth, functions, pc-service)",
+  "y": "task group (core, search, game, training, science)",
+  "z": "time (5-min map freshness, hourly rotation)"
+ },
+ "summary": {
+  "functions": 134,
+  "connected": 134
+ },
+ "iipuCatalog": {
+  "core": [
+   "doctrine-registry-read"
+  ],
+  "search": [
+   "helper-gap-fill"
+  ],
+  "game": [
+   "game-render-profile-designer",
+   "cloud-render-host",
+   "diy-game-codegen"
+  ],
+  "training": [
+   "qwen-training-jobs",
+   "ollama-proxy"
+  ],
+  "science": [
+   "schrodinger-wave-persist"
+  ]
+ },
+ "external": {
+  "pc-service": "needs your PC service or tunnel running",
+  "openclaw": "needs tunnel",
+  "deepseek": "needs new key"
+ },
+ "nodes": [
+  {
+   "id": "admin-notification",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "adsense-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "agi-sealed-hints",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ai-render-pipeline",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ai-swami-agent",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ai-swami-clone-fleet",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ai-swami-crawl-bot",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ai-swami-keepalive",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ai-swami-search",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ai-swami-stem-cell-worker",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ai-swami-university-crawler",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ai-swami-university-worker",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "archive-security-events",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "asset-orchestrator",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "broadcast-outreach",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "canva-oauth-callback",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "canva-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "claude-code-bridge",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "claude-engine",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "claude-handshake",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "clone-isomer-persist",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "cloud-render-host",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "compute-proxy",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "computer-vision",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "copilot-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "daily-revenue-summary",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "daily-wisdom-ingestion",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "darkweb-bridge",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "deepseek-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "discord-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "diy-game-codegen",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "diy-maker-generate",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "diy-post-production",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "docker-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "doctrine-registry-read",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "edge-health-snapshot",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "elevenlabs-music",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "elevenlabs-sfx",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "elevenlabs-tts",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "email-onboarding-runner",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "email-unsubscribe-verify",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "external-commerce-sync",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "facebook-messenger",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "fire-silo-github-sync",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "firecrawl-news",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "game-graphics-gen",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "game-prompt-image",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "game-render-profile-designer",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "gated-socket-bridge",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "generate-visualization",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "get-paddle-price",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ghost-probe",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ghost-seed-disperse",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "github-repo-read",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "gpu-report-ingest",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "gsc-analytics",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "gsc-weekly-report",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "handle-email-suppression",
+   "layer": "backend-function",
+   "preflight": 405,
+   "connected": true,
+   "note": "webhook (server-to-server)"
+  },
+  {
+   "id": "handle-email-unsubscribe",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "helper-gap-fill",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "huggingface-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "il-diagnose",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "instagram-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "iot-hardware-asset-sync",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "l14-ecc-ping",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "manage-bypass-config",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "marketing-mesh-orchestrator",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "mcp",
+   "layer": "backend-function",
+   "preflight": 204,
+   "connected": true,
+   "note": "MCP endpoint (204 preflight)"
+  },
+  {
+   "id": "mcp-client-proxy",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "meta-ads-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "moltbook-v3",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "msi-ai-robot-bridge",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "multi-modal-synthesis",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "mvnc-inference",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ncs-knowledge-search",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ncs-reingest",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ncs2-state",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "neural-synergy-flag",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "neuro-compute-orchestrator",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ollama-proxy",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "openvino-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "paddle-customer-portal",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "paddle-update-subscription",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "payment-webhook",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "payment-webhook-retry",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "payments-webhook",
+   "layer": "backend-function",
+   "preflight": 405,
+   "connected": true,
+   "note": "webhook (server-to-server)"
+  },
+  {
+   "id": "perplexity-responses",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "persistence-test-runner",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "ppp-wharis-python-report",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "preview-transactional-email",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "process-email-queue",
+   "layer": "backend-function",
+   "preflight": 401,
+   "connected": true,
+   "note": "queue worker (secured)"
+  },
+  {
+   "id": "protected-surface-markers-status",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "public-reference-beacon",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "python-sidecar-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "qwen-openrouter-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "qwen-training-jobs",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "render-quality-profile",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "resource-acquisition-crawl",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "retry-failed-webhooks",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "schrodinger-wave-persist",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "searxng-search",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "semrush-backlinks-leaderboard",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "send-email",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "send-transactional-email",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "seo-insights",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "seo-marketing-optimizer",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "sider-bridge",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "social-post-scheduler",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "soma-media-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "songbook-signed-url",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "stripe-bootstrap-products",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "stripe-checkout",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "stripe-portal",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "swarm-csv-export",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "swarm-dispatcher",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "swarm-replicator",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "swarm-telemetry-tick",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "symbolic-parse",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "temporal-anchor",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "tensorflow-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "tiktok-relay",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "university-assimilation-record",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "uptime-incident-report",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "veo-video-generate",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "verify-bypass",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "video-transcode",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "vpr-image-generate",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "web-random-sampling",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "webhook-receiver",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "wu-telemetry-ingest",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "youtube-analytics",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "youtube-my-uploads",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "youtube-oauth-callback",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  },
+  {
+   "id": "youtube-publish",
+   "layer": "backend-function",
+   "preflight": 200,
+   "connected": true,
+   "note": ""
+  }
+ ]
+}

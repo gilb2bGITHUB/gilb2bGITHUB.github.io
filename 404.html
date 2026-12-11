@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="google-site-verification" content="PPdUCQiQ7iUa4xqD5KrsQHsiuW4GiZhDyQrGm8FzW1E" />
+    <link rel="apple-touch-icon" href="/pwa-192x192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0a1a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="AI Swami" />
+    <!-- Removed broken /src/assets/* preload — 404s in production / desktop builds and stalled paint after reinstall -->
+    <link rel="preload" as="image" href="/ai-swami-icon.png" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" /></noscript>
+    <title>AI Swami | Accurate Answers with Context</title>
+    <meta name="description" content="Credible AI search with SME bias — prioritizes academic and institutional sources, with confidence scoring on every answer." />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+    <meta property="og:site_name" content="AI Swami" />
+    <meta property="og:locale" content="en_US" />
+    <link rel="canonical" href="https://aiswami.ai/" />
+    <meta property="og:url" content="https://aiswami.ai/" />
+    <meta name="keywords" content="AI Swami, credible search, academic search, SME bias, grounded AI search, trusted sources">
+    <meta name="author" content="G.T. Burden" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    
+    
+    <meta property="og:image" content="https://aiswami.ai/ai-swami-icon.png" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@AISwamiApp" />
+    
+    
+    <meta name="twitter:image" content="https://aiswami.ai/ai-swami-icon.png" />
+    <meta property="og:title" content="AI Swami | Accurate Answers with Context">
+  <meta name="twitter:title" content="AI Swami | Accurate Answers with Context">
+  <meta property="og:description" content="Credible AI search with SME bias — prioritizes academic and institutional sources, with confidence scoring on every answer.">
+  <meta name="twitter:description" content="Credible AI search with SME bias — prioritizes academic and institutional sources, with confidence scoring on every answer.">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Organization","name":"AI Swami","url":"https://aiswami.ai/","logo":"https://aiswami.ai/ai-swami-icon.png","founder":{"@type":"Person","name":"G.T. Burden"}}
+  </script>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebSite","name":"AI Swami","url":"https://aiswami.ai/","description":"Credible AI search with SME bias prioritizing academic and institutional sources.","potentialAction":{"@type":"SearchAction","target":"https://aiswami.ai/?q={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+   <style id="ai-swami-critical-first-paint">
+     html{background:#070b14;color:#eef6ff}body{margin:0;min-height:100vh;background:linear-gradient(180deg,#0b1324 0%,#070b14 100%);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}#root{min-height:100vh}.aiswami-first-paint-shell{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(180deg,#0b1324 0%,#070b14 100%);color:#eef6ff}.aiswami-first-paint-inner{width:min(760px,100%);border:1px solid rgba(35,211,255,.35);border-radius:8px;background:rgba(12,22,40,.94);box-shadow:0 18px 55px rgba(0,0,0,.35);padding:24px}.aiswami-first-paint-hero{display:block;margin:0 auto 16px;width:240px;height:240px;max-width:60vw;max-height:60vw;border-radius:16px;-o-object-fit:cover;object-fit:cover;background:#07101f;box-shadow:0 12px 40px rgba(35,211,255,.18)}.aiswami-first-paint-kicker{margin:0 0 8px;color:#23d3ff;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;text-align:center}.aiswami-first-paint-shell h1{margin:0;font-size:clamp(30px,7vw,52px);line-height:1.05;letter-spacing:0;text-align:center}.aiswami-first-paint-shell p{margin:12px 0 0;color:#b9c7d9;line-height:1.5}.aiswami-first-paint-form{margin-top:22px;display:flex;gap:10px}.aiswami-first-paint-form input{min-width:0;flex:1;border:1px solid rgba(255,255,255,.18);border-radius:6px;background:#07101f;color:#eef6ff;padding:12px 14px;font:inherit}.aiswami-first-paint-form button{border:0;border-radius:6px;background:#23d3ff;color:#07101f;padding:12px 16px;font-weight:900;cursor:pointer}.aiswami-first-paint-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;justify-content:center}.aiswami-first-paint-links a{color:#23d3ff;text-decoration:none;font-size:13px;font-weight:700}.aiswami-first-paint-status{margin-top:18px;font-size:12px;color:#8fa3b8;text-align:center}@media(max-width:560px){.aiswami-first-paint-shell{padding:16px;align-items:flex-start}.aiswami-first-paint-inner{padding:18px}.aiswami-first-paint-hero{width:200px;height:200px}.aiswami-first-paint-form{flex-direction:column}.aiswami-first-paint-form button{width:100%}}
+   </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZETDNJ6DFH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZETDNJ6DFH', { send_page_view: true, app_name: 'AI Swami', app_version: '1.0' });
+   </script>
+  <!-- Persistent Asset Rescue Worker (NRL-2026-0818-ASSET-RESCUE).
+       Installed once; survives all future releases. Caches nothing. Turns any
+       future "retired chunk no longer published" state into a silent one-shot
+       self-heal instead of a dead reload card. -->
+  <script data-aiswami-asset-rescue="register">
+    (function () {
+      try {
+        if (!('serviceWorker' in navigator)) return;
+        if (new URL(location.href).searchParams.get('sw') === 'off') return;
+        var register = function () {
+          navigator.serviceWorker
+            .register('/asset-rescue-sw.js', { scope: '/', updateViaCache: 'none' })
+            .catch(function () {});
+        };
+        if (document.readyState === 'complete') register();
+        else window.addEventListener('load', register, { once: true });
+      } catch (e) {}
+    })();
+  </script>
+  <script>
+    (function () {
+      var recoveredKey = 'ai-swami:boot-recovery:attempted:v1';
+      var loopCountKey = 'ai-swami:boot-recovery:count:v1';
+      var chunkRecoveryLimit = 1;
+      var criticalPattern = /(useLayoutEffect|forwardRef|createContext|Cannot read properties|Failed to fetch dynamically imported module|Importing a module script failed)/i;
+      var RECOVERY_PARAMS = ['__lovable_sha','__lovable_commit','__lovable_build','__lovable_preview_sha','__aiswami_recover','aiswami_boot_recover','aiswami_boot_reload','__fsg','__cb','__bvw'];
+
+      // NUCLEAR RESET — wipes everything client-side and reloads clean.
+      // Trigger via: ?__aiswami_hard_reset=1  (always available escape hatch)
+      // Also auto-triggers when boot recovery has looped 2+ times.
+      function nuclearReset() {
+        var origin = location.origin + '/';
+        function done() { try { location.replace(origin); } catch (e) { location.href = origin; } }
+        try {
+          try { localStorage.clear(); } catch (e) {}
+          try { sessionStorage.clear(); } catch (e) {}
+          try {
+            if (window.indexedDB && indexedDB.databases) {
+              indexedDB.databases().then(function (dbs) {
+                (dbs || []).forEach(function (d) { try { indexedDB.deleteDatabase(d.name); } catch (e) {} });
+              }).catch(function(){});
+            }
+          } catch (e) {}
+          try { document.cookie.split(';').forEach(function (c) { var n = c.split('=')[0].trim(); if (n) document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/'; }); } catch (e) {}
+          var swP = navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then(function (regs) { return Promise.all((regs || []).map(function (r) { return r.unregister(); })); }) : Promise.resolve();
+          var cP = window.caches ? caches.keys().then(function (keys) { return Promise.all((keys || []).map(function (k) { return caches.delete(k); })); }) : Promise.resolve();
+          Promise.all([swP, cP]).catch(function(){}).then(done);
+        } catch (e) { done(); }
+      }
+
+      // Handle the escape-hatch URL param synchronously BEFORE anything else runs.
+      try {
+        var _params = new URL(location.href).searchParams;
+        if (_params.has('__aiswami_hard_reset')) { nuclearReset(); return; }
+      } catch (e) {}
+
+      function buildRecoveryUrl(param) {
+        var url = new URL(location.href);
+        RECOVERY_PARAMS.forEach(function (key) { url.searchParams.delete(key); });
+        url.searchParams.set(param, Date.now());
+        return url.toString();
+      }
+      function setRecoveryUi(reason) {
+        var root = document.getElementById('root');
+        if (!root || window.__AISWAMI_BOOT_OK === true) return;
+        var shell = document.getElementById('ai-swami-first-paint-shell');
+        var status = shell && shell.querySelector('.aiswami-first-paint-status');
+        if (status) status.textContent = 'Restoring the full interface automatically…';
+        try { window.dispatchEvent(new CustomEvent('ai-swami-recovery-retry-requested', { detail: { reason: String(reason || 'boot timeout'), source: 'static-boot-guard' } })); } catch (e) {}
+      }
+      function logRecoveryEvent(kind, reason) {
+        try {
+          var raw = localStorage.getItem('ai-swami:recovery-attempt-log:v1');
+          var ring = raw ? JSON.parse(raw) : [];
+          ring.push({ ts: Date.now(), kind: kind, reason: String(reason || '').slice(0, 500), url: location.href, userAgent: navigator.userAgent });
+          while (ring.length > 100) ring.shift();
+          localStorage.setItem('ai-swami:recovery-attempt-log:v1', JSON.stringify(ring));
+          var n = parseInt(sessionStorage.getItem('ai-swami:recovery-attempt-count:session') || '0', 10) || 0;
+          sessionStorage.setItem('ai-swami:recovery-attempt-count:session', String(n + 1));
+        } catch (e) {}
+      }
+      function recover(reason) {
+        if (window.__AISWAMI_BOOT_OK === true) return;
+        var count = 0;
+        try { count = parseInt(sessionStorage.getItem(loopCountKey) || '0', 10) || 0; } catch (e) {}
+        var isChunkMiss = /Failed to fetch dynamically imported module|Importing a module script failed|ChunkLoadError|Loading chunk|\/assets\/.*\.(js|css)/i.test(String(reason || ''));
+        logRecoveryEvent(isChunkMiss && count === 0 ? 'chunk-load-failure' : 'boot-timeout', reason);
+        setRecoveryUi(reason);
+        if (count >= 1 && !isChunkMiss) return;
+        try {
+          if (isChunkMiss && count < chunkRecoveryLimit) {
+            sessionStorage.setItem(recoveredKey, String(count + 1));
+            try { sessionStorage.setItem(loopCountKey, String(count + 1)); } catch (e) {}
+            window.setTimeout(function () {
+              if (window.__AISWAMI_BOOT_OK === true) return;
+              // main.tsx is the single recovery owner whenever it evaluated.
+              // Only the static shell may navigate when the entry itself never
+              // loaded, because no module owner then exists to receive events.
+              if (window.__AISWAMI_BOOT_OWNER_ACTIVE === true) {
+                setRecoveryUi(reason);
+                return;
+              }
+              Promise.resolve()
+                .then(function () { return navigator.serviceWorker ? navigator.serviceWorker.getRegistrations() : []; })
+                .then(function (regs) { return Promise.all((regs || []).map(function (r) { return r.unregister(); })); })
+                .then(function () { return window.caches ? caches.keys() : []; })
+                .then(function (keys) { return Promise.all((keys || []).map(function (k) { return caches.delete(k); })); })
+                .finally(function () { if (window.__AISWAMI_BOOT_OK !== true && window.__AISWAMI_BOOT_OWNER_ACTIVE !== true) location.replace(buildRecoveryUrl('aiswami_boot_recover')); });
+            }, 8000);
+            return;
+          }
+        } catch (e) {}
+        setRecoveryUi(reason);
+      }
+      // Clear the loop counter once we successfully mount.
+      window.addEventListener('load', function () {
+        window.setTimeout(function () {
+          if (window.__AISWAMI_BOOT_OK === true) {
+            try { sessionStorage.removeItem(recoveredKey); sessionStorage.removeItem(loopCountKey); } catch (e) {}
+          }
+        }, 4000);
+      });
+      window.addEventListener('error', function (event) {
+        var message = String(event && (event.message || (event.error && event.error.message)) || '');
+        if (criticalPattern.test(message)) recover(message);
+      }, true);
+      window.addEventListener('unhandledrejection', function (event) {
+        var reason = event && event.reason;
+        var message = String((reason && (reason.message || reason.stack)) || reason || '');
+        if (criticalPattern.test(message)) recover(message);
+      }, true);
+      window.setTimeout(function () {
+        var mount = document.getElementById('ai-swami-react-mount');
+        var firstPaint = document.getElementById('ai-swami-first-paint-shell');
+        if (window.__AISWAMI_BOOT_OK !== true && firstPaint && (!mount || mount.childElementCount === 0)) recover('full interface did not hydrate within 25 seconds; automatic recovery requested');
+      }, 25000);
+    })();
+  </script>
+  <script>
+    (function () {
+      var legacyCardSelectors = '[data-aiswami-reload-recovery="true"],[data-aiswami-reload-card],#ai-swami-reload-recovery';
+
+      function restoreFirstPaintShell(reason) {
+        var root = document.getElementById('root');
+        if (!root) return;
+        window.__AISWAMI_BOOT_OK = false;
+        root.innerHTML = '<main id="ai-swami-first-paint-shell" class="aiswami-first-paint-shell" data-aiswami-first-paint="true" data-aiswami-loader="first-paint" aria-label="AI Swami first paint"><section class="aiswami-first-paint-inner"><img class="aiswami-first-paint-hero" src="/ai-swami-icon.png" alt="AI Swami — credible AI search" width="240" height="240" fetchpriority="high" decoding="async"><p class="aiswami-first-paint-kicker">Grounded AI search</p><h1>AI Swami</h1><p>Credible answers, live context, and protected tools remain available while the full interface reconnects.</p><form class="aiswami-first-paint-form" action="/" method="get"><input name="q" type="search" placeholder="Ask AI Swami" aria-label="Ask AI Swami"><button type="submit">Search</button></form><nav class="aiswami-first-paint-links" aria-label="Quick links"><a href="/pricing">Pricing</a><a href="/support">Support</a><a href="/shop">Shop</a><a href="/downloads">Downloads</a></nav><div class="aiswami-first-paint-status">Restoring the full interface automatically…</div></section></main>';
+        try {
+          window.dispatchEvent(new CustomEvent('ai-swami-legacy-reload-card-neutralized', { detail: { reason: String(reason || 'legacy-card') } }));
+          window.dispatchEvent(new CustomEvent('ai-swami-recovery-retry-requested', { detail: { reason: 'legacy-reload-card-neutralized', source: 'static-legacy-neutralizer' } }));
+        } catch (e) {}
+      }
+
+      // Fragments assembled at runtime so the retired copy never ships verbatim.
+      var LEGACY_HEADING = new RegExp(['ai\\s*swami\\s*reload\\s*recovery', ['could not', 'finish the', 'full module', 'load'].join('\\s+')].join('|'), 'i');
+      var LEGACY_BUTTON = new RegExp(['reload', 'ai', 'swami'].join('\\s*'), 'i');
+      var PURGE_KEY = 'ai-swami:legacy-card-static-purge:v1';
+
+      // A stale entry bundle can paint the prohibited card WITHOUT the legacy
+      // markers. Structural detection requires BOTH the recovery wording and a
+      // live control labelled with the retired action, so quoted documentation
+      // or support history can never trip it.
+      function findStructuralLegacyCard(root) {
+        var nodes = root.querySelectorAll('section, div, main, article');
+        for (var i = 0; i < nodes.length; i++) {
+          var el = nodes[i];
+          var text = (el.textContent || '').trim();
+          if (!text || text.length > 400 || !LEGACY_HEADING.test(text)) continue;
+          var controls = el.querySelectorAll('button, a[role="button"]');
+          for (var j = 0; j < controls.length; j++) {
+            if (LEGACY_BUTTON.test((controls[j].textContent || '').trim())) return el;
+          }
+        }
+        return null;
+      }
+
+      function purgeAndReloadOnce(reason) {
+        try {
+          if (sessionStorage.getItem(PURGE_KEY) === '1') return;
+          sessionStorage.setItem(PURGE_KEY, '1');
+        } catch (e) {}
+        var done = false;
+        function go() {
+          if (done) return;
+          done = true;
+          try {
+            var url = new URL(window.location.href);
+            url.searchParams.set('__lrc', String(Date.now()));
+            window.location.replace(url.toString());
+          } catch (e) { window.location.reload(); }
+        }
+        window.setTimeout(go, 1500);
+        try {
+          var jobs = [];
+          if ('serviceWorker' in navigator) {
+            jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
+              return Promise.all(rs.map(function (r) { return r.unregister().catch(function () {}); }));
+            }).catch(function () {}));
+          }
+          if (window.caches && caches.keys) {
+            jobs.push(caches.keys().then(function (ks) {
+              return Promise.all(ks.map(function (k) { return caches.delete(k).catch(function () {}); }));
+            }).catch(function () {}));
+          }
+          Promise.all(jobs).then(go, go);
+        } catch (e) { go(); }
+        void reason;
+      }
+
+      function neutralizeLegacyCard() {
+        var root = document.getElementById('root');
+        if (!root) return;
+        var explicitCard = root.querySelector(legacyCardSelectors);
+        if (explicitCard) {
+          restoreFirstPaintShell('legacy-card-selector');
+          purgeAndReloadOnce('legacy-card-selector');
+          return;
+        }
+        var structural = findStructuralLegacyCard(root);
+        if (structural) {
+          restoreFirstPaintShell('legacy-card-structural');
+          purgeAndReloadOnce('legacy-card-structural');
+        }
+      }
+
+
+      // NRL-2026-1004-FREEZE: coalesce scans (max one per 1.5s, idle-scheduled)
+      // and stop observing after 2 minutes. An unthrottled full-DOM scan on
+      // every text mutation froze scrolling on live pages with ticking counters.
+      var scanPending = false;
+      function scheduleNeutralize() {
+        if (scanPending) return;
+        scanPending = true;
+        window.setTimeout(function () {
+          var run = function () { scanPending = false; try { neutralizeLegacyCard(); } catch (e) {} };
+          if (window.requestIdleCallback) window.requestIdleCallback(run, { timeout: 1000 }); else run();
+        }, 1500);
+      }
+      function installNeutralizer() {
+        neutralizeLegacyCard();
+        try {
+          var mo = new MutationObserver(scheduleNeutralize);
+          mo.observe(document.documentElement, { childList: true, subtree: true });
+          window.setTimeout(function () { mo.disconnect(); }, 120000);
+        } catch (e) {}
+        window.addEventListener('focus', scheduleNeutralize);
+        document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') scheduleNeutralize(); });
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', installNeutralizer, { once: true });
+      else installNeutralizer();
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-VpvSlfoE.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/runtime-helpers-CmEaCU22.js">
+  <link rel="modulepreload" crossorigin href="/assets/ui-utils-C1kxpEqO.js">
+  <link rel="modulepreload" crossorigin href="/assets/three-D06pLd47.js">
+  <link rel="modulepreload" crossorigin href="/assets/react-Cke64NHh.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-DB2QiPpe.js">
+  <link rel="modulepreload" crossorigin href="/assets/supabase-BTPnesT0.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-CJKNbiKl.js">
+  <link rel="modulepreload" crossorigin href="/assets/charts-BTziRqAp.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-Dz9js7T0.css">
+</head>
+  <body>
+    <div id="root"><main id="ai-swami-first-paint-shell" class="aiswami-first-paint-shell" data-aiswami-first-paint="true" data-aiswami-loader="first-paint" aria-label="AI Swami first paint"><section class="aiswami-first-paint-inner"><img class="aiswami-first-paint-hero" src="/ai-swami-icon.png" alt="AI Swami — credible AI search" width="240" height="240" fetchpriority="high" decoding="async" /><p class="aiswami-first-paint-kicker">Grounded AI search</p><h1>AI Swami</h1><p>AI Swami is a grounded AI search tool that prioritizes academic and institutional sources. Every answer comes with context and a confidence score, so you can see how well it is supported before you rely on it. Explore search, synthesis, and tools built for credible research.</p><form class="aiswami-first-paint-form" action="/" method="get"><input name="q" type="search" placeholder="Ask AI Swami" aria-label="Ask AI Swami" /><button type="submit">Search</button></form><nav class="aiswami-first-paint-links" aria-label="Quick links"><a href="/pricing">Pricing</a><a href="/support">Support</a><a href="/shop">Shop</a><a href="/downloads">Downloads</a></nav><div class="aiswami-first-paint-status">Loading full interface…</div></section></main></div>
+  </body>
+</html>

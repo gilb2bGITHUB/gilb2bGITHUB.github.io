@@ -1,0 +1,88 @@
+./supabase/migrations/20260622184149_299fc134-9ced-4f18-88f3-2b721d508ff1.sql:15:  swami_site_url TEXT NOT NULL DEFAULT 'https://ai-swami-quest.lovable.app',
+./supabase/migrations/20260622190013_5bfc2aee-a87c-4b1c-b0dc-7e6217145556.sql:99:  ('self-host','ai-swami-quest.lovable.app','Canonical Ai Swami site'),
+./supabase/functions/ai-swami-university-crawler/index.ts:83:      headers: { 'User-Agent': 'AiSwami-University/1.0 (+https://ai-swami-quest.lovable.app)' },
+./scripts/post-publish-bundle-parity.mjs:16:  "https://ai-swami-quest.lovable.app",
+./supabase/functions/stripe-portal/index.ts:82:    const returnUrl = `${req.headers.get('origin') || 'https://ai-swami-quest.lovable.app'}/`;
+./supabase/functions/stripe-checkout/index.ts:108:      success_url: success_url || `${req.headers.get('origin') || 'https://ai-swami-quest.lovable.app'}/?checkout=success&session_id={CHECKOUT_SESSION_ID}`,
+./supabase/functions/stripe-checkout/index.ts:109:      cancel_url: cancel_url || `${req.headers.get('origin') || 'https://ai-swami-quest.lovable.app'}/?checkout=cancelled`,
+./supabase/functions/social-post-scheduler/index.ts:21:const BASE_TRACKING_URL = "https://ai-swami-quest.lovable.app";
+./supabase/functions/gsc-weekly-report/index.ts:15:const DEFAULT_SITE_URL = "https://ai-swami-quest.lovable.app/";
+./supabase/functions/email-onboarding-runner/index.ts:41:  let body = `Hi ${opts.name},\n\n${opts.topic}\n\nVisit https://ai-swami-quest.lovable.app to continue.`;
+./supabase/functions/email-onboarding-runner/index.ts:146:      const unsubscribeUrl = `https://ai-swami-quest.lovable.app/unsubscribe?email=${encodeURIComponent(c.email)}`;
+./supabase/functions/gsc-analytics/index.ts:16:const DEFAULT_SITE_URL = "https://ai-swami-quest.lovable.app/";
+./public/schemas/agi-sealed-hints-v1.schema.json:3:  "$id": "https://ai-swami-quest.lovable.app/schemas/agi-sealed-hints-v1.schema.json",
+./src/test/published-bundle-smoke.test.ts:2: * Live published-bundle smoke test for https://ai-swami-quest.lovable.app
+./src/test/published-bundle-smoke.test.ts:22:const TARGET_URL = process.env.LIVE_SMOKE_URL ?? "https://ai-swami-quest.lovable.app";
+./src/test/published-bundle-smoke.test.ts:31:(ENABLED ? describe : describe.skip)("published-bundle live smoke · ai-swami-quest.lovable.app", () => {
+./supabase/functions/send-email/index.ts:242:          ${m.action === 'cancelled' ? '<p style="color: #d4af37;">We\'d love to have you back — <a href="https://ai-swami-quest.lovable.app" style="color: #00d4ff;">resubscribe anytime</a>.</p>' : ''}
+./supabase/functions/send-email/index.ts:243:          ${m.action !== 'cancelled' ? '<p style="color: #aaa;">Enjoy your enhanced AI search experience at <a href="https://ai-swami-quest.lovable.app" style="color: #00d4ff;">ai-swami-quest.lovable.app</a></p>' : ''}
+./supabase/functions/send-email/index.ts:330:              <a href="https://ai-swami-quest.lovable.app" style="display: inline-block; background: linear-gradient(135deg, #9d4edd, #00d4ff); color: #fff; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: bold;">Start Searching</a>
+./supabase/functions/ghost-probe/index.ts:62:        "User-Agent": "AiSwami-GhostProbe/1.0 (+https://ai-swami-quest.lovable.app)",
+./src/pages/PubrefAuditPage.tsx:64:          <a className="text-swami-cyan ml-1 hover:underline" href={data?.swami_site_url ?? 'https://ai-swami-quest.lovable.app'} target="_blank" rel="noopener noreferrer">Visit Ai Swami</a>
+./public/fire-silo/openvino-ncs-bridge/tunnel-setup-guide.md:17:  `https://ai-swami-quest.lovable.app`) and the Lovable preview origin
+./public/fire-silo/creator-docs/NRL-2026-0919-GENESIS-CURRENT-STATE.md:45:- **Custom domains** — `https://aiswami.ai` and `https://www.aiswami.ai` both answered HTTP 200; `https://ai-swami-quest.lovable.app` also answered 200.
+./public/fire-silo/creator-docs/NRL-2026-0919-GENESIS-CURRENT-STATE.md:51:1. **Canonical address.** The site declares `https://ai-swami-quest.lovable.app` as its canonical origin in the head tags, the per-page SEO component, and the sitemap, while the live custom domain is `https://aiswami.ai`. Both serve identical content, which splits search-engine credit across two addresses. Recommendation: point canonical, `og:url` and the sitemap at `aiswami.ai`, and 301 the subdomain.
+./public/fire-silo/ai-swami-desktop-app-install-reinstall/reinstall-script-windows.md:15:& ([scriptblock]::Create((irm https://ai-swami-quest.lovable.app/installers/AiSwami-Install-PowerShell.ps1))) -Reinstall
+./public/fire-silo/ai-swami-desktop-app-install-reinstall/README.md:22:irm https://ai-swami-quest.lovable.app/installers/AiSwami-Install-PowerShell.ps1 | iex
+./public/fire-silo/ai-swami-desktop-app-install-reinstall/README.md:27:& ([scriptblock]::Create((irm https://ai-swami-quest.lovable.app/installers/AiSwami-Install-PowerShell.ps1))) -Reinstall
+./public/fire-silo/ai-swami-desktop-app-install-reinstall/README.md:32:& ([scriptblock]::Create((irm https://ai-swami-quest.lovable.app/installers/AiSwami-Install-PowerShell.ps1))) -RepairOnly
+./public/fire-silo/ai-swami-desktop-app-install-reinstall/README.md:37:& ([scriptblock]::Create((irm https://ai-swami-quest.lovable.app/installers/AiSwami-Install-PowerShell.ps1))) -ForceOfflineMode
+./supabase/functions/public-reference-beacon/index.ts:13:const SWAMI_SITE = 'https://ai-swami-quest.lovable.app';
+./src/pages/LessonSandbox.tsx:12:      <link rel="canonical" href="https://ai-swami-quest.lovable.app/lesson-sandbox" />
+./src/pages/LessonSandbox.tsx:15:      <meta property="og:url" content="https://ai-swami-quest.lovable.app/lesson-sandbox" />
+./src/pages/Index.tsx:229:          url: "https://ai-swami-quest.lovable.app",
+./src/pages/Index.tsx:232:            target: "https://ai-swami-quest.lovable.app/?q={search_term_string}",
+./src/pages/Downloads.tsx:155:        <link rel="canonical" href="https://ai-swami-quest.lovable.app/downloads" />
+./src/pages/Downloads.tsx:158:        <meta property="og:url" content="https://ai-swami-quest.lovable.app/downloads" />
+./src/pages/Downloads.tsx:159:        <script type="application/ld+json">{JSON.stringify({"@context":"https://schema.org","@type":"CollectionPage","name":"AI Swami Downloads","url":"https://ai-swami-quest.lovable.app/downloads","description":"Installers, shader packs, and runtime tools for AI Swami.","about":{"@type":"SoftwareApplication","name":"AI Swami Desktop","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, macOS, Linux"}})}</script>
+./src/pages/CompareAiSearchEngines.tsx:89:        { "@type": "ListItem", position: 1, name: "Home", item: "https://ai-swami-quest.lovable.app/" },
+./src/pages/CompareAiSearchEngines.tsx:90:        { "@type": "ListItem", position: 2, name: "Compare AI Search Engines", item: "https://ai-swami-quest.lovable.app/compare/ai-search-engines" },
+./supabase/functions/persistence-test-runner/index.ts:6:const PUBLISHED_URL = "https://ai-swami-quest.lovable.app/";
+./src/pages/AZ3166Console.tsx:200:        <link rel="canonical" href="https://ai-swami-quest.lovable.app/az3166" />
+./src/pages/AZ3166Console.tsx:203:        <meta property="og:url" content="https://ai-swami-quest.lovable.app/az3166" />
+./public/installers/AiSwami-Desktop-Install.sh:16:APP_URL="https://ai-swami-quest.lovable.app"
+./public/installers/AiSwami-Desktop-Install.sh:18:ICON_URL="https://ai-swami-quest.lovable.app/lovable-uploads/50c27d53-5284-4723-b544-5c5c648252a9.png"
+./public/installers/AiSwami-Desktop-Install.ps1:27:$AppUrl        = "https://ai-swami-quest.lovable.app"
+./public/installers/AiSwami-Desktop-Install.ps1:28:$IconUrl       = "https://ai-swami-quest.lovable.app/ai-swami-icon.png"
+./public/installers/AiSwami-Install-PowerShell.ps1:36:$AppUrl        = "https://ai-swami-quest.lovable.app"
+./public/installers/AiSwami-Install-PowerShell.ps1:37:$IconUrl       = "https://ai-swami-quest.lovable.app/ai-swami-icon.png"
+./public/installers/AiSwami-Install-PowerShell.ps1:38:$QRCodeUrl     = "https://ai-swami-quest.lovable.app/images/qrcode_ai-swami-quest.png"
+./public/installers/AiSwami-Install-PowerShell.ps1:242:            $dns = [System.Net.Dns]::GetHostAddresses("ai-swami-quest.lovable.app")
+./public/installers/AiSwami-Desktop-Install.bat:15:set "APP_URL=https://ai-swami-quest.lovable.app"
+./public/installers/AiSwami-Desktop-Install.bat:16:set "ICON_URL=https://ai-swami-quest.lovable.app/ai-swami-icon.png"
+./public/installers/AiSwami-Install-Java.java:33:            engine.load("https://ai-swami-quest.lovable.app");
+./public/installers/AiSwami-Desktop-Install.ini:13:URL=https://ai-swami-quest.lovable.app
+./public/installers/AiSwami-Desktop-Install.ini:42:SourceURL=https://ai-swami-quest.lovable.app/ai-swami-icon.png
+./public/installers/AiSwami-Desktop-Install.ini:65:OneLineCommand=irm https://ai-swami-quest.lovable.app/installers/AiSwami-Desktop-Install.ps1 | iex
+./public/installers/aiswami-assist.py:38:APP_URL = "https://ai-swami-quest.lovable.app"
+./public/installers/aiswami-assist.js:34:  appUrl: 'https://ai-swami-quest.lovable.app',
+./public/installers/iot-device-config.json:106:    "baseUrl": "https://ai-swami-quest.lovable.app/installers/iot-core",
+./src/lib/trusted-domains.json:43:      "primary": "https://ai-swami-quest.lovable.app",
+./src/components/CustomerFeedbackAdminPanel.tsx:35:Published URL: https://ai-swami-quest.lovable.app
+./src/components/DesktopInstallInstructions.tsx:5:const INSTALL_COMMAND = `irm https://ai-swami-quest.lovable.app/installers/AiSwami-Install-PowerShell.ps1 | iex`;
+./src/components/DesktopInstallInstructions.tsx:6:const REINSTALL_COMMAND = `& ([scriptblock]::Create((irm https://ai-swami-quest.lovable.app/installers/AiSwami-Install-PowerShell.ps1))) -Reinstall`;
+./src/components/DesktopInstallInstructions.tsx:7:const REPAIR_COMMAND = `& ([scriptblock]::Create((irm https://ai-swami-quest.lovable.app/installers/AiSwami-Install-PowerShell.ps1))) -RepairOnly`;
+./src/components/BackupDownloadConsole.tsx:268:            engine.load("https://ai-swami-quest.lovable.app");
+./src/components/SocialShareLinks.tsx:18:  appUrl = "https://ai-swami-quest.lovable.app",
+./src/components/OutreachDashboardPanel.tsx:117:        trackSearchRanking(source, keyword, position, 'https://ai-swami-quest.lovable.app');
+./src/components/SearchInterface.tsx:1999:                appUrl="https://ai-swami-quest.lovable.app"
+./src/lib/ai-swami-embed-nest/registry.ts:49:const APP_URL = 'https://ai-swami-quest.lovable.app';
+./src/components/WindowsDesktopInstallDialog.tsx:19:const BASE = 'https://ai-swami-quest.lovable.app/installers';
+./src/components/WindowsDesktopInstallDialog.tsx:31:const REINSTALL_COMMAND = `& ([scriptblock]::Create((irm https://ai-swami-quest.lovable.app/installers/AiSwami-Install-PowerShell.ps1))) -Reinstall`;
+./src/lib/tableau-ghost-seed-aiswami.ts:21:const CANONICAL_LOVABLE = 'https://ai-swami-quest.lovable.app/';
+./src/components/admin/BundleParityPanel.tsx:23:  { label: "Published (lovable.app)", url: "https://ai-swami-quest.lovable.app" },
+./src/lib/tableau-ghost-mass-distribution.ts:41:const MIRROR    = 'https://ai-swami-quest.lovable.app/';
+./src/components/admin/SeoPreviewPanel.tsx:24:const SITE = 'https://ai-swami-quest.lovable.app';
+./src/components/ReferralAttributionPanel.tsx:36:  { id: "ai-swami", name: "AI Swami (ai-swami-quest.lovable.app)", status: "connected", note: "First-party origin; receives commission credits via referral_conversions." },
+./src/lib/creator-correction-registry.ts:256:    creator_assertion: 'Still blank after multiple claimed fixes — AI repeatedly declared the blank-UI resolved while the PUBLISHED URL (ai-swami-quest.lovable.app) continued to render blank for the Creator.',
+./src/lib/bridge-status-ui.ts:124:  const base = baseUrl || 'https://ai-swami-quest.lovable.app';
+./src/lib/bridge-status-ui.ts:135:  const base = baseUrl || 'https://ai-swami-quest.lovable.app';
+./src/lib/drigpp-silo.ts:737:     irm https://ai-swami-quest.lovable.app/installers/AiSwami-Desktop-Install.ps1 | iex
+./src/lib/drigpp-silo.ts:807:  curl -fsSL https://ai-swami-quest.lovable.app/installers/AiSwami-Desktop-Install.sh | bash
+./src/lib/domain-connectivity-service.ts:10: *   - AI Swami (ai-swami-quest.lovable.app)
+./src/lib/domain-connectivity-service.ts:63:  aiSwami: 'https://ai-swami-quest.lovable.app',
+./src/lib/game-packaging-service.ts:375:Packaged by AI Swami Game Maker | https://ai-swami-quest.lovable.app
+./src/lib/game-packaging-service.ts:1122:        engine.load(gf.exists() ? gf.toURI().toString() : "https://ai-swami-quest.lovable.app");
+./src/lib/mcp-client-bridge.ts:41:  { name: "Ai Swami — Quest", url: "https://ai-swami-quest.lovable.app/mcp", notes: "Lovable-hosted Ai Swami MCP fallback" },
+./src/lib/oauth-redirect-service.ts:13:  'https://ai-swami-quest.lovable.app',
+./src/lib/reload-url-sanitizer.ts:22:  const base = typeof window !== "undefined" ? window.location.origin : "https://ai-swami-quest.lovable.app";

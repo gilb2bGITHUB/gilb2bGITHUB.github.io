@@ -1,0 +1,52 @@
+
+// ═══════════════════════════════════════════════════════════
+//  AI SWAMI — Visual Studio / VS Code Setup Guide
+//  Creator: G.T. Burden | Blueflame Enterprise
+//  Restricted: Creator/Developer & Designees Only
+// ═══════════════════════════════════════════════════════════
+
+// STEP 1: Clone Repository
+// Open VS Code → Terminal → Run:
+//   git clone <YOUR_GIT_URL> ai-swami
+//   cd ai-swami
+
+// STEP 2: Install Extensions (Recommended)
+// - ESLint (dbaeumer.vscode-eslint)
+// - Tailwind CSS IntelliSense (bradlc.vscode-tailwindcss)
+// - Prettier (esbenp.prettier-vscode)
+
+// STEP 3: Install Dependencies
+//   npm install
+
+// STEP 4: Run Development Server
+//   npm run dev
+// → Opens at http://localhost:5173
+
+// STEP 5: Build for Production
+//   npm run build
+// → Output in ./dist/
+
+// STEP 6: Package as Desktop App (Electron)
+//   npm install --save-dev electron electron-builder
+//   npx electron-packager . AiSwami --platform=win32,darwin,linux
+
+// STEP 7: Create MSI Installer (Windows)
+//   npm install --save-dev electron-builder
+//   npx electron-builder --win nsis
+// → Generates .exe and .msi installer in ./release/
+
+// ═══════════════════════════════════════════════════════════
+//  Launch.json (VS Code Debug Config)
+// ═══════════════════════════════════════════════════════════
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "AI Swami Dev",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/src"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+; Intel oneAPI DPC++ SYCL Runtime v6.0
+; Module: sycl6.dll
+; Platform: Windows x64
+; Classification: GOLD_STANDARD_REFERENCE | Graphics Assist Pipeline (GAP)
+;
+; PURPOSE:
+; Core SYCL runtime library providing the DPC++ heterogeneous programming model.
+; Bridges OpenCL compute kernels with the oneAPI Level Zero unified programming model.
+; Enables single-source C++ code to target Intel GPUs, NPUs, FPGAs, and CPUs
+; through a unified abstraction layer.
+;
+; SYCL 2020 SPECIFICATION COMPLIANCE:
+; - USM (Unified Shared Memory): device, host, shared allocations
+; - In-order and out-of-order queues
+; - Sub-groups and group algorithms
+; - Specialization constants for JIT optimization
+; - SYCL reduction operations
+; - Device selection: gpu_selector, cpu_selector, accelerator_selector
+; - Kernel bundle API for ahead-of-time (AOT) compiled kernels
+;
+; BACKEND DISPATCH:
+; - Level Zero (primary): Intel Arc/Xe/Meteor Lake GPUs via ze_loader.dll
+; - OpenCL (fallback): via pi_opencl.dll → OpenCL.dll ICD
+; - Level Zero NPU: Intel NPU via npu_level_zero_umd.dll
+;
+; INTEGRATION CHAIN:
+; sycl6.dll → pi_opencl.dll (OpenCL backend)
+;           → pi_level_zero.dll (Level Zero backend)
+;           → ze_loader.dll → GPU/NPU UMD
+;
+; EXPORTS:
+; - sycl::queue::submit()
+; - sycl::buffer<T>::get_access()
+; - sycl::handler::parallel_for()
+; - sycl::device::get_info<>()
+; - sycl::platform::get_platforms()
+; - sycl::event::wait()
+; - sycl::malloc_device() / sycl::malloc_shared() / sycl::free()
+;
+; GAP RELEVANCE:
+; Enables the Graphics Assist Pipeline to dispatch OpenCL compute kernels
+; (rotate180.cl, nv12_surface_copy.cl, color_space_convert.cl) through the
+; unified SYCL runtime, with automatic fallback between Level Zero and OpenCL
+; backends based on device availability.
+;
+; VERSION: 6.0.0 (oneAPI 2025.1)
+; BUILD: Intel(R) oneAPI DPC++/C++ Compiler 2025.1.0
+; DEPENDENCIES: pi_opencl.dll, pi_level_zero.dll, ze_loader.dll
+; STATUS: PRODUCTION READY

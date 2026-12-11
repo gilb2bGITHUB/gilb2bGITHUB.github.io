@@ -1,0 +1,16 @@
+# AI Swami
+
+> Credible AI search engine with SME bias — prioritizes academic and institutional sources for accurate answers with a 95% confidence interval.
+
+AI Swami is a specialized search and reasoning platform that grounds answers in trusted .gov, .edu, and peer-reviewed sources. It combines a credible-source crawler, contextual synthesis, and a desktop runtime for Windows, macOS, and Linux.
+
+## Pages
+
+- [Home](/): Search interface, credible-source crawler, and contextual answers.
+- [Downloads](/downloads): Desktop installers, shader packs, and runtime tools (EdgeGameAssist, AI Swami Desktop) for Windows, macOS, and Linux.
+- [AZ3166 Console](/az3166): MXChip AZ3166 IoT device routing, scan/config, handshake, and live telemetry.
+- [Lesson Sandbox](/lesson-sandbox): Interactive visual lesson sandbox.
+
+## Optional
+
+- [Build Diagnostics](/build-diagnostics): Internal build/runtime diagnostics panel.

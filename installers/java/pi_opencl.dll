@@ -1,0 +1,45 @@
+; Intel oneAPI Plugin Interface — OpenCL Backend
+; Module: pi_opencl.dll
+; Platform: Windows x64
+; Classification: GOLD_STANDARD_REFERENCE | Graphics Assist Pipeline (GAP)
+;
+; PURPOSE:
+; SYCL Plugin Interface (PI) adapter for the OpenCL backend.
+; Translates SYCL PI calls into OpenCL 3.0 API calls, enabling
+; SYCL programs to execute on any OpenCL-compatible device.
+;
+; PLUGIN INTERFACE (PI) FUNCTIONS:
+; - piPlatformsGet() → clGetPlatformIDs()
+; - piDevicesGet() → clGetDeviceIDs()
+; - piContextCreate() → clCreateContext()
+; - piQueueCreate() → clCreateCommandQueueWithProperties()
+; - piProgramBuild() → clBuildProgram()
+; - piKernelCreate() → clCreateKernel()
+; - piEnqueueKernelLaunch() → clEnqueueNDRangeKernel()
+; - piextUSMDeviceAlloc() → clDeviceMemAllocINTEL()
+; - piextUSMSharedAlloc() → clSharedMemAllocINTEL()
+;
+; OPENCL EXTENSION SUPPORT:
+; - cl_intel_dx9_media_sharing (DX9 surface interop)
+; - cl_khr_d3d11_sharing (DX11 texture interop)
+; - cl_intel_d3d11_nv12_media_sharing (NV12 zero-copy)
+; - cl_intel_unified_shared_memory (USM)
+; - cl_khr_subgroups
+; - cl_intel_spirv_device_side_aot_enqueue
+;
+; INTEGRATION CHAIN:
+; sycl6.dll → pi_opencl.dll → OpenCL.dll (ICD Loader)
+;                            → Intel GPU OpenCL UMD
+;                            → NVIDIA CUDA OpenCL (optional)
+;
+; GAP RELEVANCE:
+; Provides the OpenCL backend path for dispatching GAP compute kernels
+; (rotate180.cl, nv12_surface_copy.cl, color_space_convert.cl) when
+; Level Zero is unavailable. Enables DX9/DX11 surface sharing via
+; cl_intel_dx9_media_sharing and cl_khr_d3d11_sharing extensions,
+; bridging the MFX plugin suite to the SYCL unified programming model.
+;
+; VERSION: 6.0.0 (oneAPI 2025.1)
+; ICD TARGET: OpenCL 3.0
+; DEPENDENCIES: OpenCL.dll (ICD Loader)
+; STATUS: PRODUCTION READY

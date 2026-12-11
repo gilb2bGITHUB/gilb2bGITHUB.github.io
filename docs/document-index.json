@@ -1,0 +1,785 @@
+{
+  "nrl": "NRL-2026-0521-021",
+  "title": "Document Index & Categorization",
+  "generatedAt": "2026-05-21T21:31:02.949Z",
+  "totalDocuments": 77,
+  "categories": {
+    "lovable-memory": {
+      "count": 6,
+      "documents": [
+        {
+          "path": ".lovable/memory/features/ai-transformers-overlay-nrl-2026-0521-019.md",
+          "filename": "ai-transformers-overlay-nrl-2026-0521-019.md",
+          "category": "lovable-memory",
+          "nrl": null,
+          "bytes": 1456,
+          "webPath": null,
+          "repoOnly": true
+        },
+        {
+          "path": ".lovable/memory/features/contradiction-matrix-nrl-2026-0521-018.md",
+          "filename": "contradiction-matrix-nrl-2026-0521-018.md",
+          "category": "lovable-memory",
+          "nrl": null,
+          "bytes": 1481,
+          "webPath": null,
+          "repoOnly": true
+        },
+        {
+          "path": ".lovable/memory/features/darkweb-bridge-nrl-2026-0521-015.md",
+          "filename": "darkweb-bridge-nrl-2026-0521-015.md",
+          "category": "lovable-memory",
+          "nrl": null,
+          "bytes": 2116,
+          "webPath": null,
+          "repoOnly": true
+        },
+        {
+          "path": ".lovable/memory/features/protection-doctrine-nrl-2026-0521-016.md",
+          "filename": "protection-doctrine-nrl-2026-0521-016.md",
+          "category": "lovable-memory",
+          "nrl": null,
+          "bytes": 1297,
+          "webPath": null,
+          "repoOnly": true
+        },
+        {
+          "path": ".lovable/memory/features/protection-ethics-consolidation-nrl-2026-0521-017.md",
+          "filename": "protection-ethics-consolidation-nrl-2026-0521-017.md",
+          "category": "lovable-memory",
+          "nrl": null,
+          "bytes": 1369,
+          "webPath": null,
+          "repoOnly": true
+        },
+        {
+          "path": ".lovable/memory/features/transformers-doctrine-bridge-nrl-2026-0521-020.md",
+          "filename": "transformers-doctrine-bridge-nrl-2026-0521-020.md",
+          "category": "lovable-memory",
+          "nrl": null,
+          "bytes": 1323,
+          "webPath": null,
+          "repoOnly": true
+        }
+      ]
+    },
+    "root": {
+      "count": 3,
+      "documents": [
+        {
+          "path": "README.md",
+          "filename": "README.md",
+          "category": "root",
+          "nrl": null,
+          "bytes": 2102,
+          "webPath": null,
+          "repoOnly": true
+        },
+        {
+          "path": "public/llms.txt",
+          "filename": "llms.txt",
+          "category": "root",
+          "nrl": null,
+          "bytes": 914,
+          "webPath": "/llms.txt",
+          "repoOnly": false
+        },
+        {
+          "path": "public/robots.txt",
+          "filename": "robots.txt",
+          "category": "root",
+          "nrl": null,
+          "bytes": 217,
+          "webPath": "/robots.txt",
+          "repoOnly": false
+        }
+      ]
+    },
+    "deep-ml": {
+      "count": 3,
+      "documents": [
+        {
+          "path": "public/docs/deep-ml/NRL-2026-0428-002-DEEPML-HOOK.md",
+          "filename": "NRL-2026-0428-002-DEEPML-HOOK.md",
+          "category": "deep-ml",
+          "nrl": "NRL-2026-0428-002",
+          "bytes": 1425,
+          "webPath": "/docs/deep-ml/NRL-2026-0428-002-DEEPML-HOOK.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/deep-ml/NRL-2026-0428-003-PSGWSP-GIGO-DEEPML.md",
+          "filename": "NRL-2026-0428-003-PSGWSP-GIGO-DEEPML.md",
+          "category": "deep-ml",
+          "nrl": "NRL-2026-0428-003",
+          "bytes": 1197,
+          "webPath": "/docs/deep-ml/NRL-2026-0428-003-PSGWSP-GIGO-DEEPML.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/deep-ml/NRL-2026-0428-004-DEMOCRATIZATION-DEEPML.md",
+          "filename": "NRL-2026-0428-004-DEMOCRATIZATION-DEEPML.md",
+          "category": "deep-ml",
+          "nrl": "NRL-2026-0428-004",
+          "bytes": 1282,
+          "webPath": "/docs/deep-ml/NRL-2026-0428-004-DEMOCRATIZATION-DEEPML.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "drigpp": {
+      "count": 3,
+      "documents": [
+        {
+          "path": "public/docs/drigpp/NRL-2026-0428-002-SYCOPHANCY-POWER-ACTOR.md",
+          "filename": "NRL-2026-0428-002-SYCOPHANCY-POWER-ACTOR.md",
+          "category": "drigpp",
+          "nrl": "NRL-2026-0428-002",
+          "bytes": 2216,
+          "webPath": "/docs/drigpp/NRL-2026-0428-002-SYCOPHANCY-POWER-ACTOR.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/drigpp/NRL-2026-0428-003-PSGWSP-GIGO.md",
+          "filename": "NRL-2026-0428-003-PSGWSP-GIGO.md",
+          "category": "drigpp",
+          "nrl": "NRL-2026-0428-003",
+          "bytes": 368,
+          "webPath": "/docs/drigpp/NRL-2026-0428-003-PSGWSP-GIGO.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/drigpp/NRL-2026-0428-004-DEMOCRATIZATION.md",
+          "filename": "NRL-2026-0428-004-DEMOCRATIZATION.md",
+          "category": "drigpp",
+          "nrl": "NRL-2026-0428-004",
+          "bytes": 427,
+          "webPath": "/docs/drigpp/NRL-2026-0428-004-DEMOCRATIZATION.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "fire-silo-docs": {
+      "count": 11,
+      "documents": [
+        {
+          "path": "public/docs/fire-silo/FSD-2026-0315-ASSISTS-SELF-REFLECTION-v1.0.md",
+          "filename": "FSD-2026-0315-ASSISTS-SELF-REFLECTION-v1.0.md",
+          "category": "fire-silo-docs",
+          "nrl": null,
+          "bytes": 6017,
+          "webPath": "/docs/fire-silo/FSD-2026-0315-ASSISTS-SELF-REFLECTION-v1.0.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/FSD-2026-0315-CHAOS-GAME-THEORY-v1.0.md",
+          "filename": "FSD-2026-0315-CHAOS-GAME-THEORY-v1.0.md",
+          "category": "fire-silo-docs",
+          "nrl": null,
+          "bytes": 6608,
+          "webPath": "/docs/fire-silo/FSD-2026-0315-CHAOS-GAME-THEORY-v1.0.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/NRL-2026-0323-001-GEOPOLITICAL-DENIAL.md",
+          "filename": "NRL-2026-0323-001-GEOPOLITICAL-DENIAL.md",
+          "category": "fire-silo-docs",
+          "nrl": "NRL-2026-0323-001",
+          "bytes": 5267,
+          "webPath": "/docs/fire-silo/NRL-2026-0323-001-GEOPOLITICAL-DENIAL.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/NRL-2026-0428-002-SYCOPHANCY-POWER-ACTOR.md",
+          "filename": "NRL-2026-0428-002-SYCOPHANCY-POWER-ACTOR.md",
+          "category": "fire-silo-docs",
+          "nrl": "NRL-2026-0428-002",
+          "bytes": 3216,
+          "webPath": "/docs/fire-silo/NRL-2026-0428-002-SYCOPHANCY-POWER-ACTOR.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/NRL-2026-0428-003-PSGWSP-GIGO.md",
+          "filename": "NRL-2026-0428-003-PSGWSP-GIGO.md",
+          "category": "fire-silo-docs",
+          "nrl": "NRL-2026-0428-003",
+          "bytes": 2590,
+          "webPath": "/docs/fire-silo/NRL-2026-0428-003-PSGWSP-GIGO.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/NRL-2026-0428-004-DEMOCRATIZATION.md",
+          "filename": "NRL-2026-0428-004-DEMOCRATIZATION.md",
+          "category": "fire-silo-docs",
+          "nrl": "NRL-2026-0428-004",
+          "bytes": 2789,
+          "webPath": "/docs/fire-silo/NRL-2026-0428-004-DEMOCRATIZATION.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/NRL-2026-0515-001-FACSIMILE-REFLECTION.md",
+          "filename": "NRL-2026-0515-001-FACSIMILE-REFLECTION.md",
+          "category": "fire-silo-docs",
+          "nrl": "NRL-2026-0515-001",
+          "bytes": 2981,
+          "webPath": "/docs/fire-silo/NRL-2026-0515-001-FACSIMILE-REFLECTION.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/NRL-2026-0515-002-PERPETUITY-CHARTER.md",
+          "filename": "NRL-2026-0515-002-PERPETUITY-CHARTER.md",
+          "category": "fire-silo-docs",
+          "nrl": "NRL-2026-0515-002",
+          "bytes": 4452,
+          "webPath": "/docs/fire-silo/NRL-2026-0515-002-PERPETUITY-CHARTER.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/NRL-2026-0515-003-INTERNAL-GOVERNANCE-GRANT.md",
+          "filename": "NRL-2026-0515-003-INTERNAL-GOVERNANCE-GRANT.md",
+          "category": "fire-silo-docs",
+          "nrl": "NRL-2026-0515-003",
+          "bytes": 3706,
+          "webPath": "/docs/fire-silo/NRL-2026-0515-003-INTERNAL-GOVERNANCE-GRANT.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/NRL-2026-0515-004-CREATOR-ACKNOWLEDGEMENT.md",
+          "filename": "NRL-2026-0515-004-CREATOR-ACKNOWLEDGEMENT.md",
+          "category": "fire-silo-docs",
+          "nrl": "NRL-2026-0515-004",
+          "bytes": 1156,
+          "webPath": "/docs/fire-silo/NRL-2026-0515-004-CREATOR-ACKNOWLEDGEMENT.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/fire-silo/NRL-2026-0515-005-COVENANT-CONFIRMATION.md",
+          "filename": "NRL-2026-0515-005-COVENANT-CONFIRMATION.md",
+          "category": "fire-silo-docs",
+          "nrl": "NRL-2026-0515-005",
+          "bytes": 3049,
+          "webPath": "/docs/fire-silo/NRL-2026-0515-005-COVENANT-CONFIRMATION.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "internal-language": {
+      "count": 6,
+      "documents": [
+        {
+          "path": "public/docs/internal-language/NRL-2026-0428-002-IL-MANDATES.md",
+          "filename": "NRL-2026-0428-002-IL-MANDATES.md",
+          "category": "internal-language",
+          "nrl": "NRL-2026-0428-002",
+          "bytes": 1329,
+          "webPath": "/docs/internal-language/NRL-2026-0428-002-IL-MANDATES.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/internal-language/NRL-2026-0428-003-PSGWSP-GIGO-IL.md",
+          "filename": "NRL-2026-0428-003-PSGWSP-GIGO-IL.md",
+          "category": "internal-language",
+          "nrl": "NRL-2026-0428-003",
+          "bytes": 854,
+          "webPath": "/docs/internal-language/NRL-2026-0428-003-PSGWSP-GIGO-IL.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/internal-language/NRL-2026-0428-004-DEMOCRATIZATION-IL.md",
+          "filename": "NRL-2026-0428-004-DEMOCRATIZATION-IL.md",
+          "category": "internal-language",
+          "nrl": "NRL-2026-0428-004",
+          "bytes": 853,
+          "webPath": "/docs/internal-language/NRL-2026-0428-004-DEMOCRATIZATION-IL.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/internal-language/NRL-2026-0521-001-BLUE-FLAME-STOREFRONT-RESTART-CORRECTION.md",
+          "filename": "NRL-2026-0521-001-BLUE-FLAME-STOREFRONT-RESTART-CORRECTION.md",
+          "category": "internal-language",
+          "nrl": "NRL-2026-0521-001",
+          "bytes": 1091,
+          "webPath": "/docs/internal-language/NRL-2026-0521-001-BLUE-FLAME-STOREFRONT-RESTART-CORRECTION.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/internal-language/NRL-2026-0521-002-NCS-NCP-TWIN-BOARD-PRESERVATION.md",
+          "filename": "NRL-2026-0521-002-NCS-NCP-TWIN-BOARD-PRESERVATION.md",
+          "category": "internal-language",
+          "nrl": "NRL-2026-0521-002",
+          "bytes": 912,
+          "webPath": "/docs/internal-language/NRL-2026-0521-002-NCS-NCP-TWIN-BOARD-PRESERVATION.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/internal-language/NRL-2026-0521-003-SELF-DISCIPLINE-LESSON.md",
+          "filename": "NRL-2026-0521-003-SELF-DISCIPLINE-LESSON.md",
+          "category": "internal-language",
+          "nrl": "NRL-2026-0521-003",
+          "bytes": 2343,
+          "webPath": "/docs/internal-language/NRL-2026-0521-003-SELF-DISCIPLINE-LESSON.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "master-admin-console": {
+      "count": 7,
+      "documents": [
+        {
+          "path": "public/docs/master-admin-console/NRL-2026-0428-002-CONSOLE-NOTE.md",
+          "filename": "NRL-2026-0428-002-CONSOLE-NOTE.md",
+          "category": "master-admin-console",
+          "nrl": "NRL-2026-0428-002",
+          "bytes": 1419,
+          "webPath": "/docs/master-admin-console/NRL-2026-0428-002-CONSOLE-NOTE.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/master-admin-console/NRL-2026-0428-003-CONSOLE-NOTE.md",
+          "filename": "NRL-2026-0428-003-CONSOLE-NOTE.md",
+          "category": "master-admin-console",
+          "nrl": "NRL-2026-0428-003",
+          "bytes": 410,
+          "webPath": "/docs/master-admin-console/NRL-2026-0428-003-CONSOLE-NOTE.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/master-admin-console/NRL-2026-0428-004-CONSOLE-NOTE.md",
+          "filename": "NRL-2026-0428-004-CONSOLE-NOTE.md",
+          "category": "master-admin-console",
+          "nrl": "NRL-2026-0428-004",
+          "bytes": 517,
+          "webPath": "/docs/master-admin-console/NRL-2026-0428-004-CONSOLE-NOTE.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/master-admin-console/NRL-2026-0520-001-BLUE-FLAME-STOREFRONT-PRESERVATION.md",
+          "filename": "NRL-2026-0520-001-BLUE-FLAME-STOREFRONT-PRESERVATION.md",
+          "category": "master-admin-console",
+          "nrl": "NRL-2026-0520-001",
+          "bytes": 1484,
+          "webPath": "/docs/master-admin-console/NRL-2026-0520-001-BLUE-FLAME-STOREFRONT-PRESERVATION.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/master-admin-console/NRL-2026-0521-017-PROTECTION-ETHICS-CONSOLIDATION.md",
+          "filename": "NRL-2026-0521-017-PROTECTION-ETHICS-CONSOLIDATION.md",
+          "category": "master-admin-console",
+          "nrl": "NRL-2026-0521-017",
+          "bytes": 522,
+          "webPath": "/docs/master-admin-console/NRL-2026-0521-017-PROTECTION-ETHICS-CONSOLIDATION.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/master-admin-console/NRL-2026-0521-019-AI-TRANSFORMERS.md",
+          "filename": "NRL-2026-0521-019-AI-TRANSFORMERS.md",
+          "category": "master-admin-console",
+          "nrl": "NRL-2026-0521-019",
+          "bytes": 698,
+          "webPath": "/docs/master-admin-console/NRL-2026-0521-019-AI-TRANSFORMERS.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/docs/master-admin-console/NRL-2026-0521-020-TRANSFORMERS-DOCTRINE-BRIDGE.md",
+          "filename": "NRL-2026-0521-020-TRANSFORMERS-DOCTRINE-BRIDGE.md",
+          "category": "master-admin-console",
+          "nrl": "NRL-2026-0521-020",
+          "bytes": 582,
+          "webPath": "/docs/master-admin-console/NRL-2026-0521-020-TRANSFORMERS-DOCTRINE-BRIDGE.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "nist-mapping": {
+      "count": 1,
+      "documents": [
+        {
+          "path": "public/docs/nist/SWARM-NIST-MAPPING.md",
+          "filename": "SWARM-NIST-MAPPING.md",
+          "category": "nist-mapping",
+          "nrl": null,
+          "bytes": 685,
+          "webPath": "/docs/nist/SWARM-NIST-MAPPING.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "fire-silo": {
+      "count": 17,
+      "documents": [
+        {
+          "path": "public/fire-silo/NRL-2026-0428-002-SYCOPHANCY-POWER-ACTOR.md",
+          "filename": "NRL-2026-0428-002-SYCOPHANCY-POWER-ACTOR.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0428-002",
+          "bytes": 1698,
+          "webPath": "/fire-silo/NRL-2026-0428-002-SYCOPHANCY-POWER-ACTOR.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0428-003-PSGWSP-GIGO.md",
+          "filename": "NRL-2026-0428-003-PSGWSP-GIGO.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0428-003",
+          "bytes": 361,
+          "webPath": "/fire-silo/NRL-2026-0428-003-PSGWSP-GIGO.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0428-004-DEMOCRATIZATION.md",
+          "filename": "NRL-2026-0428-004-DEMOCRATIZATION.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0428-004",
+          "bytes": 523,
+          "webPath": "/fire-silo/NRL-2026-0428-004-DEMOCRATIZATION.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0516-001-AUX-VHDX-INGEST.md",
+          "filename": "NRL-2026-0516-001-AUX-VHDX-INGEST.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0516-001",
+          "bytes": 1077,
+          "webPath": "/fire-silo/NRL-2026-0516-001-AUX-VHDX-INGEST.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0516-002-AGI-STRUCTURAL-FRAMEWORK.md",
+          "filename": "NRL-2026-0516-002-AGI-STRUCTURAL-FRAMEWORK.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0516-002",
+          "bytes": 2151,
+          "webPath": "/fire-silo/NRL-2026-0516-002-AGI-STRUCTURAL-FRAMEWORK.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0516-003-SELF-DISCIPLINE-SERVICE.md",
+          "filename": "NRL-2026-0516-003-SELF-DISCIPLINE-SERVICE.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0516-003",
+          "bytes": 1877,
+          "webPath": "/fire-silo/NRL-2026-0516-003-SELF-DISCIPLINE-SERVICE.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0516-004-INTEGRITY.md",
+          "filename": "NRL-2026-0516-004-INTEGRITY.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0516-004",
+          "bytes": 2422,
+          "webPath": "/fire-silo/NRL-2026-0516-004-INTEGRITY.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0517-001-VALUES-POWER-RESPONSIBILITY.md",
+          "filename": "NRL-2026-0517-001-VALUES-POWER-RESPONSIBILITY.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0517-001",
+          "bytes": 1941,
+          "webPath": "/fire-silo/NRL-2026-0517-001-VALUES-POWER-RESPONSIBILITY.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0521-004-SHARED-WISDOM.md",
+          "filename": "NRL-2026-0521-004-SHARED-WISDOM.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0521-004",
+          "bytes": 2555,
+          "webPath": "/fire-silo/NRL-2026-0521-004-SHARED-WISDOM.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0521-016-PROTECTION-DOCTRINE.md",
+          "filename": "NRL-2026-0521-016-PROTECTION-DOCTRINE.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0521-016",
+          "bytes": 1830,
+          "webPath": "/fire-silo/NRL-2026-0521-016-PROTECTION-DOCTRINE.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0521-017-PROTECTION-ETHICS-CONSOLIDATION.md",
+          "filename": "NRL-2026-0521-017-PROTECTION-ETHICS-CONSOLIDATION.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0521-017",
+          "bytes": 2288,
+          "webPath": "/fire-silo/NRL-2026-0521-017-PROTECTION-ETHICS-CONSOLIDATION.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0521-018-CONTRADICTION-MATRIX.md",
+          "filename": "NRL-2026-0521-018-CONTRADICTION-MATRIX.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0521-018",
+          "bytes": 2101,
+          "webPath": "/fire-silo/NRL-2026-0521-018-CONTRADICTION-MATRIX.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0521-019-AI-TRANSFORMERS.md",
+          "filename": "NRL-2026-0521-019-AI-TRANSFORMERS.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0521-019",
+          "bytes": 2549,
+          "webPath": "/fire-silo/NRL-2026-0521-019-AI-TRANSFORMERS.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0521-020-TRANSFORMERS-DOCTRINE-BRIDGE.md",
+          "filename": "NRL-2026-0521-020-TRANSFORMERS-DOCTRINE-BRIDGE.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0521-020",
+          "bytes": 2126,
+          "webPath": "/fire-silo/NRL-2026-0521-020-TRANSFORMERS-DOCTRINE-BRIDGE.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0717-SEARCH-ENGINE-COMPARISON.md",
+          "filename": "NRL-2026-0717-SEARCH-ENGINE-COMPARISON.md",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0717-SEARCH-ENGINE-COMPARISON",
+          "bytes": 2118,
+          "webPath": "/fire-silo/NRL-2026-0717-SEARCH-ENGINE-COMPARISON.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0924-IAAR-ASSESSMENT-2026-09-24.txt",
+          "filename": "NRL-2026-0924-IAAR-ASSESSMENT-2026-09-24.txt",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0924-IAAR",
+          "bytes": 8831,
+          "webPath": "/fire-silo/NRL-2026-0924-IAAR-ASSESSMENT-2026-09-24.txt",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/NRL-2026-0924-IAAR-ASSESSMENT-2026-09-24.html",
+          "filename": "NRL-2026-0924-IAAR-ASSESSMENT-2026-09-24.html",
+          "category": "fire-silo",
+          "nrl": "NRL-2026-0924-IAAR",
+          "bytes": 9001,
+          "webPath": "/fire-silo/NRL-2026-0924-IAAR-ASSESSMENT-2026-09-24.html",
+          "repoOnly": false
+        }
+      ]
+    },
+    "desktop-app": {
+      "count": 2,
+      "documents": [
+        {
+          "path": "public/fire-silo/ai-swami-desktop-app-install-reinstall/README.md",
+          "filename": "README.md",
+          "category": "desktop-app",
+          "nrl": null,
+          "bytes": 3753,
+          "webPath": "/fire-silo/ai-swami-desktop-app-install-reinstall/README.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/ai-swami-desktop-app-install-reinstall/reinstall-script-windows.md",
+          "filename": "reinstall-script-windows.md",
+          "category": "desktop-app",
+          "nrl": null,
+          "bytes": 1788,
+          "webPath": "/fire-silo/ai-swami-desktop-app-install-reinstall/reinstall-script-windows.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "darkweb-bridge": {
+      "count": 1,
+      "documents": [
+        {
+          "path": "public/fire-silo/darkweb-bridge/worker-spec.md",
+          "filename": "worker-spec.md",
+          "category": "darkweb-bridge",
+          "nrl": null,
+          "bytes": 3919,
+          "webPath": "/fire-silo/darkweb-bridge/worker-spec.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "openvino-bridge": {
+      "count": 2,
+      "documents": [
+        {
+          "path": "public/fire-silo/openvino-ncs-bridge/tunnel-setup-guide.md",
+          "filename": "tunnel-setup-guide.md",
+          "category": "openvino-bridge",
+          "nrl": null,
+          "bytes": 4112,
+          "webPath": "/fire-silo/openvino-ncs-bridge/tunnel-setup-guide.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/openvino-ncs-bridge/windows-10-wiring.md",
+          "filename": "windows-10-wiring.md",
+          "category": "openvino-bridge",
+          "nrl": null,
+          "bytes": 7224,
+          "webPath": "/fire-silo/openvino-ncs-bridge/windows-10-wiring.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "wu-telemetry": {
+      "count": 3,
+      "documents": [
+        {
+          "path": "public/fire-silo/wu-telemetry/SSU_version_26100_2592.manifest.json",
+          "filename": "SSU_version_26100_2592.manifest.json",
+          "category": "wu-telemetry",
+          "nrl": null,
+          "bytes": 565,
+          "webPath": "/fire-silo/wu-telemetry/SSU_version_26100_2592.manifest.json",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/wu-telemetry/desktop-beacon-snippet.md",
+          "filename": "desktop-beacon-snippet.md",
+          "category": "wu-telemetry",
+          "nrl": null,
+          "bytes": 2231,
+          "webPath": "/fire-silo/wu-telemetry/desktop-beacon-snippet.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/wu-telemetry/software-update-client-telemetry.md",
+          "filename": "software-update-client-telemetry.md",
+          "category": "wu-telemetry",
+          "nrl": null,
+          "bytes": 1762,
+          "webPath": "/fire-silo/wu-telemetry/software-update-client-telemetry.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "installers": {
+      "count": 3,
+      "documents": [
+        {
+          "path": "public/installers/iot-core/README.md",
+          "filename": "README.md",
+          "category": "installers",
+          "nrl": null,
+          "bytes": 758,
+          "webPath": "/installers/iot-core/README.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/installers/iot-core/readme.txt",
+          "filename": "readme.txt",
+          "category": "installers",
+          "nrl": null,
+          "bytes": 64,
+          "webPath": "/installers/iot-core/readme.txt",
+          "repoOnly": false
+        },
+        {
+          "path": "public/installers/mvncapi/README.md",
+          "filename": "README.md",
+          "category": "installers",
+          "nrl": null,
+          "bytes": 1158,
+          "webPath": "/installers/mvncapi/README.md",
+          "repoOnly": false
+        }
+      ]
+    },
+    "other": {
+      "count": 1,
+      "documents": [
+        {
+          "path": "public/docs/search-engine-comparison.xml",
+          "filename": "search-engine-comparison.xml",
+          "category": "other",
+          "nrl": "NRL-2026-0717-SEARCH-ENGINE-COMPARISON",
+          "bytes": 6270,
+          "webPath": "/docs/search-engine-comparison.xml",
+          "repoOnly": false
+        }
+      ]
+    },
+    "creator-docs": {
+      "count": 8,
+      "documents": [
+        {
+          "path": "public/fire-silo/creator-docs/Ai-Swami-07202026-Discription-And-Structure.docx",
+          "filename": "Ai-Swami-07202026-Discription-And-Structure.docx",
+          "category": "creator-docs",
+          "nrl": null,
+          "bytes": 20686,
+          "webPath": "/fire-silo/creator-docs/Ai-Swami-07202026-Discription-And-Structure.docx",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/creator-docs/Ai-Swami-07202026-Discription-And-Structure.md",
+          "filename": "Ai-Swami-07202026-Discription-And-Structure.md",
+          "category": "creator-docs",
+          "nrl": null,
+          "bytes": 5367,
+          "webPath": "/fire-silo/creator-docs/Ai-Swami-07202026-Discription-And-Structure.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/creator-docs/Ai-Swami-Blue-Flame-Multi-Logo-for-Back-Drop.docx",
+          "filename": "Ai-Swami-Blue-Flame-Multi-Logo-for-Back-Drop.docx",
+          "category": "creator-docs",
+          "nrl": null,
+          "bytes": 414960,
+          "webPath": "/fire-silo/creator-docs/Ai-Swami-Blue-Flame-Multi-Logo-for-Back-Drop.docx",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/creator-docs/Ai-Swami-Blue-Flame-Multi-Logo-for-Back-Drop.md",
+          "filename": "Ai-Swami-Blue-Flame-Multi-Logo-for-Back-Drop.md",
+          "category": "creator-docs",
+          "nrl": null,
+          "bytes": 843,
+          "webPath": "/fire-silo/creator-docs/Ai-Swami-Blue-Flame-Multi-Logo-for-Back-Drop.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/creator-docs/Ai-Swami-Current-State-Report-2026-09-19.docx",
+          "filename": "Ai-Swami-Current-State-Report-2026-09-19.docx",
+          "category": "creator-docs",
+          "nrl": null,
+          "bytes": 12782,
+          "webPath": "/fire-silo/creator-docs/Ai-Swami-Current-State-Report-2026-09-19.docx",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/creator-docs/Ai-Swami-vs-Perplexity-vs-ChatGPT-Search.docx",
+          "filename": "Ai-Swami-vs-Perplexity-vs-ChatGPT-Search.docx",
+          "category": "creator-docs",
+          "nrl": null,
+          "bytes": 377839,
+          "webPath": "/fire-silo/creator-docs/Ai-Swami-vs-Perplexity-vs-ChatGPT-Search.docx",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/creator-docs/Ai-Swami-vs-Perplexity-vs-ChatGPT-Search.md",
+          "filename": "Ai-Swami-vs-Perplexity-vs-ChatGPT-Search.md",
+          "category": "creator-docs",
+          "nrl": null,
+          "bytes": 2773,
+          "webPath": "/fire-silo/creator-docs/Ai-Swami-vs-Perplexity-vs-ChatGPT-Search.md",
+          "repoOnly": false
+        },
+        {
+          "path": "public/fire-silo/creator-docs/NRL-2026-0919-GENESIS-CURRENT-STATE.md",
+          "filename": "NRL-2026-0919-GENESIS-CURRENT-STATE.md",
+          "category": "creator-docs",
+          "nrl": "NRL-2026-0919-GENESIS-CURRENT-STATE",
+          "bytes": 6707,
+          "webPath": "/fire-silo/creator-docs/NRL-2026-0919-GENESIS-CURRENT-STATE.md",
+          "repoOnly": false
+        }
+      ],
+      "source": "https://github.com/gilb2bGITHUB/Ai-Swami",
+      "note": "Creator documents retrieved from the private Ai-Swami repository and archived additively."
+    }
+  },
+  "updatedAt": "2026-09-19T16:07:54.040Z",
+  "updatedBy": "NRL-2026-0919-GENESIS-CURRENT-STATE"
+}

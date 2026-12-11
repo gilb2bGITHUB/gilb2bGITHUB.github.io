@@ -1,0 +1,12 @@
+STUB:mfxplugin64_hw.dll|Intel MFX Hardware Plugin Runtime|GPU Accelerated|x64
+Plugin Type: MFXGenericPlugin (mfxCreateGenericPlugin export)
+Capabilities: Hardware-accelerated video processing plugins
+  - Rotate180: GPU surface rotation via OpenCL compute
+  - HEVC Decode: Hardware HEVC/H.265 decoder plugin
+  - HEVC Encode: Hardware HEVC/H.265 encoder plugin  
+  - VP9 Decode: Hardware VP9 decoder plugin
+Surface Sharing: D3D9 (IDirect3DSurface9), D3D11 (ID3D11Texture2D), VA-API (VASurfaceID)
+OpenCL Bridge: cl_intel_dx9_media_sharing / cl_khr_d3d11_sharing
+Plugin GUID Registration: MFXVideoUSER_Register / MFXVideoUSER_Load
+Dependencies: libmfxhw64.dll, OpenCL.dll, d3d11.dll
+GAP Integration: Push-pull passthrough for real-time frame processing

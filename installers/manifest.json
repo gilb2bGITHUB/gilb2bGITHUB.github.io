@@ -1,0 +1,29 @@
+{
+  "nrl": "NRL-2026-0522-001",
+  "schema": "ai-swami.desktop-installer-manifest/v1",
+  "channel": "stable",
+  "currentVersion": "4.2.0",
+  "updatedAt": "2026-05-22T02:15:00Z",
+  "platforms": {
+    "windows": {
+      "installer": "/installers/AiSwami-Desktop-Install.ps1",
+      "fallback": "/installers/AiSwami-Desktop-Install.bat",
+      "minVersion": "4.0.0"
+    },
+    "linux": {
+      "installer": "/installers/AiSwami-Desktop-Install.sh",
+      "minVersion": "4.0.0"
+    },
+    "macos": {
+      "installer": "/installers/AiSwami-Desktop-Install.sh",
+      "minVersion": "4.0.0"
+    }
+  },
+  "requiredAssets": [
+    "/installers/AiSwami-Desktop-Install.ps1",
+    "/installers/AiSwami-Desktop-Install.sh",
+    "/installers/AiSwami-Desktop-Install.bat",
+    "/installers/AiSwami-Desktop-Install.ini"
+  ],
+  "notes": "Desktop drift-remediation source of truth. Compared against locally-cached version at boot + on reconnect."
+}

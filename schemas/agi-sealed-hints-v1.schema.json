@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://aiswami.ai/schemas/agi-sealed-hints-v1.schema.json",
+  "title": "AGI Sealed Hints Response v1.0.0",
+  "description": "NRL-2026-0516-002 — Versioned response contract for the agi-sealed-hints edge function.",
+  "type": "object",
+  "required": [
+    "schemaVersion", "apiVersion", "nrl", "ok", "driftDetected",
+    "expectedCrc", "actualCrc", "fingerprint", "mode", "pillarCount", "hints", "generatedAt"
+  ],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "apiVersion": { "type": "string", "const": "v1" },
+    "nrl": { "type": "string", "const": "NRL-2026-0516-002-AGI-STRUCTURAL-FRAMEWORK" },
+    "ok": { "type": "boolean" },
+    "driftDetected": { "type": "boolean" },
+    "expectedCrc": { "type": "number" },
+    "actualCrc": { "type": "number" },
+    "fingerprint": { "type": "string" },
+    "mode": { "type": "string", "const": "additive-overlay" },
+    "pillarCount": { "type": "integer", "minimum": 0 },
+    "hints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pillar", "bridges", "rationale"],
+        "properties": {
+          "pillar": { "type": "string" },
+          "bridges": { "type": "array", "items": { "type": "string" } },
+          "rationale": { "type": "string" }
+        }
+      }
+    },
+    "message": { "type": "string" },
+    "generatedAt": { "type": "string", "format": "date-time" }
+  }
+}

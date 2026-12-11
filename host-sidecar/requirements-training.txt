@@ -1,0 +1,10 @@
+# Ai Swami · Qwen training host runtime (operator GPU machine only)
+# Install AFTER installing a CUDA-matched torch build, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch>=2.3
+transformers>=4.44
+datasets>=2.20
+peft>=0.12
+accelerate>=0.33
+sentencepiece>=0.2
+requests>=2.32

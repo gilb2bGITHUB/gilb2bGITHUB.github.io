@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-04-28T20:08:36.199Z",
+  "source": "scripts/production-build-preflight.mjs",
+  "scope": "project-level diagnostics; managed Lovable production fetch cannot be modified from app code",
+  "remote": {
+    "name": "origin",
+    "url": "https://***@lovable.code.storage/40069aff-333c-492c-bdf5-09c2400833d5.git",
+    "urlDetected": true
+  },
+  "repository": {
+    "branch": "edit/edt-ffea9af4-7b12-4771-b529-a53b126dc0ae",
+    "commit": "637bdaee"
+  },
+  "network": {
+    "timeoutMs": 5000,
+    "retries": 2,
+    "backoffMs": 1000,
+    "reachability": "reachable",
+    "fetchDryRun": "passed"
+  },
+  "auth": {
+    "status": "remote HEAD visible",
+    "nonInteractivePrompting": "disabled"
+  },
+  "timeoutSignals": {
+    "status124OrTimedOut": false,
+    "matches": []
+  },
+  "checks": {
+    "remoteUrl": true,
+    "branch": true,
+    "head": true,
+    "auth": true,
+    "fetchDryRun": true
+  },
+  "probes": {
+    "remoteUrl": {
+      "command": "git remote get-url origin",
+      "ok": true,
+      "status": 0,
+      "signal": null,
+      "durationMs": 20,
+      "timedOut": false,
+      "stdout": "https://***@lovable.code.storage/40069aff-333c-492c-bdf5-09c2400833d5.git\n",
+      "stderr": "",
+      "error": null
+    },
+    "branch": {
+      "command": "git rev-parse --abbrev-ref HEAD",
+      "ok": true,
+      "status": 0,
+      "signal": null,
+      "durationMs": 11,
+      "timedOut": false,
+      "stdout": "edit/edt-ffea9af4-7b12-4771-b529-a53b126dc0ae\n",
+      "stderr": "",
+      "error": null
+    },
+    "head": {
+      "command": "git rev-parse --short HEAD",
+      "ok": true,
+      "status": 0,
+      "signal": null,
+      "durationMs": 10,
+      "timedOut": false,
+      "stdout": "637bdaee\n",
+      "stderr": "",
+      "error": null
+    },
+    "auth": {
+      "command": "git ls-remote --exit-code origin HEAD",
+      "ok": true,
+      "status": 0,
+      "signal": null,
+      "durationMs": 160,
+      "timedOut": false,
+      "stdout": "c3d400b91a94b3a283f871ee375c5f94bd2eef2b\tHEAD\n",
+      "stderr": "",
+      "error": null
+    },
+    "fetchDryRun": {
+      "label": "git fetch dry-run",
+      "ok": true,
+      "timedOut": false,
+      "attempts": [
+        {
+          "attempt": 1,
+          "command": "git fetch --dry-run --no-tags origin",
+          "ok": true,
+          "status": 0,
+          "signal": null,
+          "durationMs": 172,
+          "timedOut": false,
+          "stdout": "",
+          "stderr": "",
+          "error": null
+        }
+      ]
+    }
+  },
+  "overallPass": true,
+  "summary": "Preflight passed: repository remote is reachable and git fetch dry-run completed."
+}

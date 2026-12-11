@@ -1,0 +1,15 @@
+STUB:tbb12_flow.dll|Intel oneAPI Threading Building Blocks (oneTBB) v2021.13|x64
+TBB Flow Graph Runtime — Parallel Task Graphs for GPU/CPU Heterogeneous Compute
+Exports: tbb::flow::graph, tbb::flow::function_node, tbb::flow::join_node,
+         tbb::flow::broadcast_node, tbb::flow::continue_node,
+         tbb::flow::buffer_node, tbb::flow::queue_node,
+         tbb::flow::sequencer_node, tbb::flow::limiter_node,
+         tbb::flow::split_node, tbb::flow::indexer_node
+Graph Topology: DAG-based dependency resolution with automatic parallelism
+Scheduler: Work-stealing with NUMA-aware task distribution
+Integration: SYCL interop via sycl::queue → tbb::task_arena bridge
+             OpenCL kernel dispatch via tbb::flow::async_node
+Thread Model: Cooperative multitasking with lightweight task objects
+Memory: Scalable memory allocator (tbbmalloc) with thread-local caching
+Dependencies: sycl6.dll, pi_opencl.dll, pi_level_zero.dll
+GAP Pipeline: Task graph orchestration for multi-stage render pipeline

@@ -1,0 +1,137 @@
+{
+  "configVersion": "4.1.0",
+  "description": "IoT device configuration template for AI Swami desktop installer",
+  "generatedBy": "AiSwami-Installer",
+  "drigReference": "drig-015",
+  
+  "defaults": {
+    "analysisLevels": {
+      "L1": {
+        "label": "Basic",
+        "minRAM_GB": 2,
+        "minCores": 2,
+        "minGPU_MB": 0,
+        "rendering": { "targetFPS": 15, "maxResolution": "720p", "enableWebGL": false, "enableAnimations": false, "reducedMotion": true },
+        "caching": { "maxEntries": 128, "maxSizeMB": 64, "enablePrefetch": false, "ttlMinutes": 15 },
+        "processing": { "maxConcurrent": 2, "timeoutSec": 60, "maxTokens": 8000, "batchProcessing": false },
+        "iotBridge": { "spongeLanes": 32, "translationBuffer": 128, "hshsRelay": false }
+      },
+      "L2": {
+        "label": "Standard",
+        "minRAM_GB": 4,
+        "minCores": 4,
+        "minGPU_MB": 0,
+        "rendering": { "targetFPS": 30, "maxResolution": "1080p", "enableWebGL": true, "enableAnimations": true, "reducedMotion": false },
+        "caching": { "maxEntries": 256, "maxSizeMB": 128, "enablePrefetch": false, "ttlMinutes": 30 },
+        "processing": { "maxConcurrent": 4, "timeoutSec": 120, "maxTokens": 16000, "batchProcessing": false },
+        "iotBridge": { "spongeLanes": 64, "translationBuffer": 256, "hshsRelay": false }
+      },
+      "L3": {
+        "label": "Enhanced",
+        "minRAM_GB": 8,
+        "minCores": 4,
+        "minGPU_MB": 1024,
+        "rendering": { "targetFPS": 30, "maxResolution": "1440p", "enableWebGL": true, "enableAnimations": true, "reducedMotion": false },
+        "caching": { "maxEntries": 384, "maxSizeMB": 192, "enablePrefetch": true, "ttlMinutes": 60 },
+        "processing": { "maxConcurrent": 6, "timeoutSec": 180, "maxTokens": 20000, "batchProcessing": true },
+        "iotBridge": { "spongeLanes": 96, "translationBuffer": 384, "hshsRelay": true }
+      },
+      "L4": {
+        "label": "High-Performance",
+        "minRAM_GB": 16,
+        "minCores": 8,
+        "minGPU_MB": 2048,
+        "rendering": { "targetFPS": 60, "maxResolution": "2160p", "enableWebGL": true, "enableAnimations": true, "reducedMotion": false },
+        "caching": { "maxEntries": 512, "maxSizeMB": 256, "enablePrefetch": true, "ttlMinutes": 60 },
+        "processing": { "maxConcurrent": 8, "timeoutSec": 240, "maxTokens": 24000, "batchProcessing": true },
+        "iotBridge": { "spongeLanes": 128, "translationBuffer": 512, "hshsRelay": true }
+      },
+      "L5": {
+        "label": "Ultra",
+        "minRAM_GB": 32,
+        "minCores": 12,
+        "minGPU_MB": 4096,
+        "rendering": { "targetFPS": 60, "maxResolution": "2160p", "enableWebGL": true, "enableAnimations": true, "reducedMotion": false },
+        "caching": { "maxEntries": 512, "maxSizeMB": 512, "enablePrefetch": true, "ttlMinutes": 120 },
+        "processing": { "maxConcurrent": 12, "timeoutSec": 300, "maxTokens": 24000, "batchProcessing": true },
+        "iotBridge": { "spongeLanes": 128, "translationBuffer": 512, "hshsRelay": true }
+      }
+    }
+  },
+
+  "refractionCache": {
+    "maxEntries": 512,
+    "slingshotArcs": 64,
+    "performanceSamples": 200,
+    "scalingFactor": "memoryGB * 64"
+  },
+
+  "supportedDeviceTypes": [
+    "desktop",
+    "laptop",
+    "tablet",
+    "iot-gateway",
+    "embedded",
+    "mbed-mcu",
+    "vhdx-virtual"
+  ],
+
+  "mbedPlatform": {
+    "description": "ARM mbed OS embedded platform integration for MCU-class IoT nodes",
+    "firmwareVersion": "0221",
+    "firmwareBuild": "Oct 11 2016 13:37:37",
+    "supportedBoards": [
+      "NUCLEO-F401RE", "NUCLEO-L476RG", "DISCO-L475VG-IOT01A",
+      "LPC1768", "K64F", "ARCH_MAX", "NUCLEO-H743ZI",
+      "DISCO-F769NI", "NUCLEO-WB55RG", "MIMXRT1050_EVK"
+    ],
+    "protocols": ["MQTT", "CoAP", "HTTP", "WebSocket", "BLE", "LoRaWAN", "6LoWPAN"],
+    "rtos": "mbed OS 6.x",
+    "sdkReference": "azure-iot-hub-sdk",
+    "userAgentTemplate": "{identifier}/{version}({runtime};{os} {release};{arch})"
+  },
+
+  "vhdxVirtualDisk": {
+    "description": "Hyper-V VHDX virtual disk image support for compute emulator acceleration",
+    "referenceFile": "smol-bin.x64.vhdx",
+    "format": "VHDX",
+    "architecture": "x64",
+    "capabilities": ["dynamic-expansion", "snapshot-chain", "resilient-log", "block-size-optimization"],
+    "computeEmulatorBinding": "Microsoft_Azure_Compute_Emulator_-_v2.9",
+    "msdtcService": "msdtc-3.exe"
+  },
+
+
+  "iotCoreTools": {
+    "baseUrl": "https://aiswami.ai/installers/iot-core",
+    "tools": [
+      { "name": "IoTCoreShell.cmd", "category": "shell", "required": false },
+      { "name": "buildpkg.cmd", "category": "build", "required": false },
+      { "name": "buildimage.cmd", "category": "build", "required": false },
+      { "name": "buildallpackages.cmd", "category": "build", "required": false },
+      { "name": "buildallproducts.cmd", "category": "build", "required": false },
+      { "name": "setenv.cmd", "category": "config", "required": false },
+      { "name": "setOEM.cmd", "category": "config", "required": false },
+      { "name": "setversion.cmd", "category": "config", "required": false },
+      { "name": "newproduct.cmd", "category": "create", "required": false },
+      { "name": "newbsp.cmd", "category": "create", "required": false },
+      { "name": "newappxpkg.cmd", "category": "create", "required": false },
+      { "name": "newdrvpkg.cmd", "category": "create", "required": false },
+      { "name": "newcommonpkg.cmd", "category": "create", "required": false },
+      { "name": "newpkg.cmd", "category": "create", "required": false },
+      { "name": "newupdate.cmd", "category": "update", "required": false },
+      { "name": "inf2cab.cmd", "category": "convert", "required": false },
+      { "name": "inf2pkg.cmd", "category": "convert", "required": false },
+      { "name": "LaunchTool.cmd", "category": "shell", "required": false }
+    ]
+  },
+
+  "hardwareProbeFields": [
+    "cpu.name", "cpu.cores", "cpu.maxClockMHz", "cpu.architecture",
+    "gpu.name", "gpu.memoryMB", "gpu.driverVersion",
+    "memory.totalGB",
+    "disk.freeGB", "disk.totalGB",
+    "os.name", "os.build", "os.version", "os.locale", "os.timezone",
+    "network.ipAddress", "network.macAddress", "network.dhcpEnabled"
+  ]
+}
